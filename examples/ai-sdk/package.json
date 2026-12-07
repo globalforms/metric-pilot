@@ -1,0 +1,1 @@
+{"name":"globalforms-ai-sdk-example","private":true,"type":"module","scripts":{"test":"node --test test.mjs"},"dependencies":{"ai":"7.1.1"}}
