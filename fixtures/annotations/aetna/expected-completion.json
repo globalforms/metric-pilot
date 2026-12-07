@@ -1,0 +1,143 @@
+{
+  "f01": {
+    "value": "Taller Órbita (ficticio)"
+  },
+  "f02": {
+    "value": "DEMO-POL-02"
+  },
+  "f03": {
+    "value": "DEMO-MEMBER-03"
+  },
+  "f04": {
+    "value": "Clara Luna"
+  },
+  "f05": {
+    "status": "invalid"
+  },
+  "f07": {
+    "value": "100 Calle Ejemplo, Ciudad Demo, NY 00000"
+  },
+  "f08": {
+    "status": "conflicting"
+  },
+  "f09": {
+    "value": "Mateo Sol"
+  },
+  "f10": {
+    "status": "missing"
+  },
+  "f11": {
+    "value": "1988-02-29"
+  },
+  "f18-date": {
+    "value": "2026-10-12"
+  },
+  "f18-time": {
+    "value": "09:15"
+  },
+  "f06": {
+    "value": "active"
+  },
+  "f12": {
+    "value": "spouse"
+  },
+  "f15": {
+    "value": "married"
+  },
+  "f16": {
+    "value": "no"
+  },
+  "f18": {
+    "value": "yes"
+  },
+  "f18-period": {
+    "value": "am"
+  },
+  "f19": {
+    "value": "no"
+  },
+  "f20": {
+    "value": "no"
+  },
+  "f27": {
+    "value": "2026-10-12"
+  },
+  "f28": {
+    "value": "2026-10-12"
+  },
+  "f39-name": {
+    "value": "Dra. Irene Vega"
+  },
+  "f39-address": {
+    "value": "200 Avenida Ejemplo"
+  },
+  "f39-locality": {
+    "value": "Ciudad Demo, NY 00000"
+  },
+  "f40": {
+    "value": "212-555-0104"
+  },
+  "f41": {
+    "value": "DEMO-TAX-41"
+  },
+  "f42": {
+    "value": "DEMO-ACCOUNT-42"
+  },
+  "f43-charge": {
+    "value": 120
+  },
+  "f43-paid": {
+    "value": 20
+  },
+  "f43-balance": {
+    "value": 100
+  },
+  "f45": {
+    "value": "DEMO-PROVIDER-45"
+  },
+  "f37-1": {
+    "value": "Esguince de tobillo"
+  },
+  "f38-1-date": {
+    "value": "2026-10-12"
+  },
+  "f38-1-place": {
+    "value": "Consultorio"
+  },
+  "f38-1-procedure": {
+    "value": "DEMO-P01"
+  },
+  "f38-1-description": {
+    "value": "Consulta ambulatoria"
+  },
+  "f38-1-charge": {
+    "value": 80
+  },
+  "f38-1-units": {
+    "value": 1
+  },
+  "f38-1-diagnosis": {
+    "value": "DEMO-DX1"
+  },
+  "f38-2-date": {
+    "value": "2026-10-12"
+  },
+  "f38-2-place": {
+    "value": "Consultorio"
+  },
+  "f38-2-procedure": {
+    "value": "DEMO-P02"
+  },
+  "f38-2-description": {
+    "value": "Vendaje de tobillo"
+  },
+  "f38-2-charge": {
+    "value": 40
+  },
+  "f38-2-units": {
+    "value": 1
+  },
+  "f38-2-diagnosis": {
+    "value": "DEMO-DX1"
+  }
+}

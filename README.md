@@ -32,6 +32,8 @@ GLOBALFORMS_FIXTURE=all uv run --locked --extra notebook jupyter nbconvert \
   --to notebook --execute --inplace --ExecutePreprocessor.record_timing=False GlobalForms-metric-pilot.ipynb
 ```
 
+[Open the Aetna fixture](fixtures/annotations/aetna/README.md) for the annotated preview, fictional claim, expected answers, probe scores and notebook instructions.
+
 ### Preview the Aetna source locally
 
 Set `FIXTURE = fetch_aetna_pdf()` in the notebook’s first code cell and run all cells. This downloads the issuer’s three-page blank form into the user cache and displays a local page preview. The helper verifies the recorded SHA-256 on download and on cache hits. Selecting an existing PDF path also opens the source preview. [Issuer PDF](https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/individuals-families-health-insurance/document-library/medical-claim-form-spanish.pdf)

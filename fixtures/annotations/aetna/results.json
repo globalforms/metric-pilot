@@ -1,0 +1,394 @@
+{
+  "expected": {
+    "flattened_baseline": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 0,
+        "denominator": 46,
+        "percent": 0.0
+      },
+      "active_field_accuracy": {
+        "numerator": 93,
+        "denominator": 93,
+        "percent": 100.0
+      },
+      "complete_form_success": true,
+      "unmatched_entry_count": 0
+    },
+    "reason_aware": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 0,
+        "denominator": 22,
+        "percent": 0.0
+      },
+      "active_field_accuracy": {
+        "numerator": 69,
+        "denominator": 69,
+        "percent": 100.0
+      },
+      "complete_form_success": true,
+      "unmatched_entry_count": 0,
+      "unexpected_entries_by_omission_reason": {
+        "inactive": 0,
+        "optional_omission": 0,
+        "unoccupied": 0,
+        "human_action": 0
+      }
+    }
+  },
+  "raw_invalid_dob": {
+    "flattened_baseline": {
+      "normalized_value_accuracy": {
+        "numerator": 46,
+        "denominator": 47,
+        "percent": 97.87
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 0,
+        "denominator": 46,
+        "percent": 0.0
+      },
+      "active_field_accuracy": {
+        "numerator": 93,
+        "denominator": 93,
+        "percent": 100.0
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0
+    },
+    "reason_aware": {
+      "normalized_value_accuracy": {
+        "numerator": 46,
+        "denominator": 47,
+        "percent": 97.87
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 0,
+        "denominator": 22,
+        "percent": 0.0
+      },
+      "active_field_accuracy": {
+        "numerator": 69,
+        "denominator": 69,
+        "percent": 100.0
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0,
+      "unexpected_entries_by_omission_reason": {
+        "inactive": 0,
+        "optional_omission": 0,
+        "unoccupied": 0,
+        "human_action": 0
+      }
+    }
+  },
+  "missing_dob_entry": {
+    "flattened_baseline": {
+      "normalized_value_accuracy": {
+        "numerator": 46,
+        "denominator": 47,
+        "percent": 97.87
+      },
+      "expected_answer_coverage": {
+        "numerator": 46,
+        "denominator": 47,
+        "percent": 97.87
+      },
+      "inactive_entry_rate": {
+        "numerator": 0,
+        "denominator": 46,
+        "percent": 0.0
+      },
+      "active_field_accuracy": {
+        "numerator": 92,
+        "denominator": 93,
+        "percent": 98.92
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0
+    },
+    "reason_aware": {
+      "normalized_value_accuracy": {
+        "numerator": 46,
+        "denominator": 47,
+        "percent": 97.87
+      },
+      "expected_answer_coverage": {
+        "numerator": 46,
+        "denominator": 47,
+        "percent": 97.87
+      },
+      "inactive_entry_rate": {
+        "numerator": 0,
+        "denominator": 22,
+        "percent": 0.0
+      },
+      "active_field_accuracy": {
+        "numerator": 68,
+        "denominator": 69,
+        "percent": 98.55
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0,
+      "unexpected_entries_by_omission_reason": {
+        "inactive": 0,
+        "optional_omission": 0,
+        "unoccupied": 0,
+        "human_action": 0
+      }
+    }
+  },
+  "inactive_other_coverage": {
+    "flattened_baseline": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 1,
+        "denominator": 46,
+        "percent": 2.17
+      },
+      "active_field_accuracy": {
+        "numerator": 92,
+        "denominator": 93,
+        "percent": 98.92
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0
+    },
+    "reason_aware": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 1,
+        "denominator": 22,
+        "percent": 4.55
+      },
+      "active_field_accuracy": {
+        "numerator": 68,
+        "denominator": 69,
+        "percent": 98.55
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0,
+      "unexpected_entries_by_omission_reason": {
+        "inactive": 1,
+        "optional_omission": 0,
+        "unoccupied": 0,
+        "human_action": 0
+      }
+    }
+  },
+  "optional_sex": {
+    "flattened_baseline": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 1,
+        "denominator": 46,
+        "percent": 2.17
+      },
+      "active_field_accuracy": {
+        "numerator": 92,
+        "denominator": 93,
+        "percent": 98.92
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0
+    },
+    "reason_aware": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 0,
+        "denominator": 22,
+        "percent": 0.0
+      },
+      "active_field_accuracy": {
+        "numerator": 69,
+        "denominator": 69,
+        "percent": 100.0
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0,
+      "unexpected_entries_by_omission_reason": {
+        "inactive": 0,
+        "optional_omission": 1,
+        "unoccupied": 0,
+        "human_action": 0
+      }
+    }
+  },
+  "unoccupied_service_row": {
+    "flattened_baseline": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 1,
+        "denominator": 46,
+        "percent": 2.17
+      },
+      "active_field_accuracy": {
+        "numerator": 92,
+        "denominator": 93,
+        "percent": 98.92
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0
+    },
+    "reason_aware": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 0,
+        "denominator": 22,
+        "percent": 0.0
+      },
+      "active_field_accuracy": {
+        "numerator": 69,
+        "denominator": 69,
+        "percent": 100.0
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0,
+      "unexpected_entries_by_omission_reason": {
+        "inactive": 0,
+        "optional_omission": 0,
+        "unoccupied": 1,
+        "human_action": 0
+      }
+    }
+  },
+  "pending_signature_date": {
+    "flattened_baseline": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 1,
+        "denominator": 46,
+        "percent": 2.17
+      },
+      "active_field_accuracy": {
+        "numerator": 92,
+        "denominator": 93,
+        "percent": 98.92
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0
+    },
+    "reason_aware": {
+      "normalized_value_accuracy": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "expected_answer_coverage": {
+        "numerator": 47,
+        "denominator": 47,
+        "percent": 100.0
+      },
+      "inactive_entry_rate": {
+        "numerator": 0,
+        "denominator": 22,
+        "percent": 0.0
+      },
+      "active_field_accuracy": {
+        "numerator": 69,
+        "denominator": 69,
+        "percent": 100.0
+      },
+      "complete_form_success": false,
+      "unmatched_entry_count": 0,
+      "unexpected_entries_by_omission_reason": {
+        "inactive": 0,
+        "optional_omission": 0,
+        "unoccupied": 0,
+        "human_action": 1
+      }
+    }
+  }
+}

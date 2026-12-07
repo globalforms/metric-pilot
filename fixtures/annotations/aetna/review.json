@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "kind": "omission-annotation",
+  "annotation": "aetna-candidate.json",
+  "case": "reference.json",
+  "scenario": "scenario.md",
+  "results": "results.json"
+}
