@@ -1,0 +1,8928 @@
+{
+  "schemaVersion": "0.1.0-draft.1",
+  "revision": 1,
+  "state": "draft",
+  "document": {
+    "id": "GF-P02",
+    "source": {
+      "sha256": "4db1ae400b793177ae4a95c5af57bb4a3f88ad7bbd54490f591cdc81de19390a",
+      "urls": [
+        "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/individuals-families-health-insurance/document-library/medical-claim-form-spanish.pdf"
+      ]
+    },
+    "coordinateFrame": "pdf_points_top_left_unrotated_crop_relative",
+    "pages": [
+      {
+        "number": 1,
+        "width": 612,
+        "height": 792,
+        "rotation": 0,
+        "inputKind": "flat-digital",
+        "coverage": "in_progress",
+        "negativeStatus": "has_answer_targets",
+        "reviewedLayers": []
+      },
+      {
+        "number": 2,
+        "width": 612,
+        "height": 792,
+        "rotation": 0,
+        "inputKind": "flat-digital",
+        "coverage": "in_progress",
+        "negativeStatus": "has_answer_targets",
+        "reviewedLayers": []
+      },
+      {
+        "number": 3,
+        "width": 612,
+        "height": 792,
+        "rotation": 0,
+        "inputKind": "flat-digital",
+        "coverage": "in_progress",
+        "negativeStatus": "no_answer_targets",
+        "reviewedLayers": []
+      }
+    ]
+  },
+  "regions": [
+    {
+      "id": "r-p1-signature",
+      "page": 1,
+      "bbox": [
+        29.04,
+        467.28,
+        405.9,
+        9.24
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "b42958f9835938ebe81bd5958c98dbee75451b87dc6d60f068a05ce855f39f35",
+        "inputBBox": [
+          44,
+          708,
+          615,
+          14
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-p1-date",
+      "page": 1,
+      "bbox": [
+        439.56,
+        467.28,
+        143.88,
+        9.24
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "b42958f9835938ebe81bd5958c98dbee75451b87dc6d60f068a05ce855f39f35",
+        "inputBBox": [
+          666,
+          708,
+          218,
+          14
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f01",
+      "page": 2,
+      "bbox": [
+        31.68,
+        81.18,
+        418.44,
+        11.88
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          48,
+          123,
+          634,
+          18
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f02",
+      "page": 2,
+      "bbox": [
+        454.74,
+        81.18,
+        130.68,
+        11.88
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          689,
+          123,
+          198,
+          18
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f03",
+      "page": 2,
+      "bbox": [
+        31.02,
+        109.56,
+        140.58,
+        9.9
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          47,
+          166,
+          213,
+          15
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f04",
+      "page": 2,
+      "bbox": [
+        175.56,
+        103.62,
+        274.56,
+        15.84
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          266,
+          157,
+          416,
+          24
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f05",
+      "page": 2,
+      "bbox": [
+        454.74,
+        109.56,
+        130.68,
+        9.9
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          689,
+          166,
+          198,
+          15
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f06-date",
+      "page": 2,
+      "bbox": [
+        42.24,
+        142.56,
+        128.04,
+        5.28
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          64,
+          216,
+          194,
+          8
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f07",
+      "page": 2,
+      "bbox": [
+        175.56,
+        131.34,
+        274.56,
+        16.5
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          266,
+          199,
+          416,
+          25
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f08",
+      "page": 2,
+      "bbox": [
+        464.64,
+        137.94,
+        117.48,
+        9.9
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          704,
+          209,
+          178,
+          15
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f09",
+      "page": 2,
+      "bbox": [
+        31.02,
+        157.74,
+        140.58,
+        21.78
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          47,
+          239,
+          213,
+          33
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f10",
+      "page": 2,
+      "bbox": [
+        175.56,
+        157.74,
+        156.42,
+        21.78
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          266,
+          239,
+          237,
+          33
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f11",
+      "page": 2,
+      "bbox": [
+        335.94,
+        165.66,
+        114.84,
+        13.86
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          509,
+          251,
+          174,
+          21
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f13",
+      "page": 2,
+      "bbox": [
+        31.68,
+        189.42,
+        312.84,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          48,
+          287,
+          474,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f17",
+      "page": 2,
+      "bbox": [
+        335.28,
+        207.24,
+        250.14,
+        11.22
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          508,
+          314,
+          379,
+          17
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f18-date",
+      "page": 2,
+      "bbox": [
+        176.88,
+        231.0,
+        50.82,
+        6.6
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          268,
+          350,
+          77,
+          10
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f18-time",
+      "page": 2,
+      "bbox": [
+        244.2,
+        231.0,
+        54.78,
+        6.6
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          370,
+          350,
+          83,
+          10
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f06-active",
+      "page": 2,
+      "bbox": [
+        43.56,
+        122.1,
+        7.26,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          66,
+          185,
+          11,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f06-retired",
+      "page": 2,
+      "bbox": [
+        101.64,
+        122.1,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          154,
+          185,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f07-new-yes",
+      "page": 2,
+      "bbox": [
+        318.12,
+        123.42,
+        5.94,
+        5.94
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          482,
+          187,
+          9,
+          9
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f12-employee",
+      "page": 2,
+      "bbox": [
+        454.74,
+        158.4,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          689,
+          240,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f12-spouse",
+      "page": 2,
+      "bbox": [
+        506.88,
+        158.4,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          768,
+          240,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f12-child",
+      "page": 2,
+      "bbox": [
+        454.74,
+        168.96,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          689,
+          256,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f12-other",
+      "page": 2,
+      "bbox": [
+        506.88,
+        168.96,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          768,
+          256,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f14-male",
+      "page": 2,
+      "bbox": [
+        361.68,
+        190.08,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          548,
+          288,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f14-female",
+      "page": 2,
+      "bbox": [
+        409.2,
+        190.08,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          620,
+          288,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f15-married",
+      "page": 2,
+      "bbox": [
+        43.56,
+        208.56,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          66,
+          316,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f15-single",
+      "page": 2,
+      "bbox": [
+        101.64,
+        208.56,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          154,
+          316,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f16-no",
+      "page": 2,
+      "bbox": [
+        192.06,
+        208.56,
+        7.26,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          291,
+          316,
+          11,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f16-yes",
+      "page": 2,
+      "bbox": [
+        223.08,
+        208.56,
+        7.26,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          338,
+          316,
+          11,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f18-no",
+      "page": 2,
+      "bbox": [
+        43.56,
+        230.34,
+        7.26,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          66,
+          349,
+          11,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f18-yes",
+      "page": 2,
+      "bbox": [
+        71.94,
+        230.34,
+        7.26,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          109,
+          349,
+          11,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f18-period-am",
+      "page": 2,
+      "bbox": [
+        301.62,
+        230.34,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          457,
+          349,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f18-period-pm",
+      "page": 2,
+      "bbox": [
+        327.36,
+        230.34,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          496,
+          349,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f19-no",
+      "page": 2,
+      "bbox": [
+        466.62,
+        230.34,
+        7.26,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          707,
+          349,
+          11,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f19-yes",
+      "page": 2,
+      "bbox": [
+        497.64,
+        230.34,
+        7.26,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          754,
+          349,
+          11,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f20-no",
+      "page": 2,
+      "bbox": [
+        43.56,
+        266.64,
+        7.26,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          66,
+          404,
+          11,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f20-yes",
+      "page": 2,
+      "bbox": [
+        71.94,
+        266.64,
+        7.26,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          109,
+          404,
+          11,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f21",
+      "page": 2,
+      "bbox": [
+        335.28,
+        266.64,
+        250.14,
+        9.9
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          508,
+          404,
+          379,
+          15
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f22",
+      "page": 2,
+      "bbox": [
+        30.36,
+        286.44,
+        132.0,
+        13.86
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          46,
+          434,
+          200,
+          21
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f23",
+      "page": 2,
+      "bbox": [
+        166.32,
+        286.44,
+        283.8,
+        13.86
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          252,
+          434,
+          430,
+          21
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f24",
+      "page": 2,
+      "bbox": [
+        454.08,
+        293.7,
+        131.34,
+        6.6
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          688,
+          445,
+          199,
+          10
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f25-sign",
+      "page": 2,
+      "bbox": [
+        166.98,
+        360.36,
+        285.12,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          253,
+          546,
+          432,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f25-date",
+      "page": 2,
+      "bbox": [
+        481.14,
+        360.36,
+        97.02,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          729,
+          546,
+          147,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f26-sign",
+      "page": 2,
+      "bbox": [
+        166.98,
+        382.14,
+        285.12,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          253,
+          579,
+          432,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f26-date",
+      "page": 2,
+      "bbox": [
+        481.14,
+        382.14,
+        97.02,
+        7.26
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          729,
+          579,
+          147,
+          11
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f27",
+      "page": 2,
+      "bbox": [
+        30.36,
+        421.74,
+        132.66,
+        9.9
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          46,
+          639,
+          201,
+          15
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f28",
+      "page": 2,
+      "bbox": [
+        166.32,
+        421.74,
+        135.96,
+        9.9
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          252,
+          639,
+          206,
+          15
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f29",
+      "page": 2,
+      "bbox": [
+        306.24,
+        421.74,
+        157.08,
+        9.9
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          464,
+          639,
+          238,
+          15
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f31",
+      "page": 2,
+      "bbox": [
+        30.36,
+        447.48,
+        131.34,
+        4.62
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          46,
+          678,
+          199,
+          7
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f32-start",
+      "page": 2,
+      "bbox": [
+        195.36,
+        441.54,
+        73.92,
+        10.56
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          296,
+          669,
+          112,
+          16
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f32-end",
+      "page": 2,
+      "bbox": [
+        287.76,
+        441.54,
+        89.1,
+        10.56
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          436,
+          669,
+          135,
+          16
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f33-start",
+      "page": 2,
+      "bbox": [
+        410.52,
+        441.54,
+        75.24,
+        10.56
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          622,
+          669,
+          114,
+          16
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f33-end",
+      "page": 2,
+      "bbox": [
+        502.92,
+        441.54,
+        81.84,
+        10.56
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          762,
+          669,
+          124,
+          16
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f34",
+      "page": 2,
+      "bbox": [
+        31.68,
+        460.68,
+        271.26,
+        10.56
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          48,
+          698,
+          411,
+          16
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f35-admit",
+      "page": 2,
+      "bbox": [
+        344.52,
+        461.34,
+        93.06,
+        9.9
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          522,
+          699,
+          141,
+          15
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f35-discharge",
+      "page": 2,
+      "bbox": [
+        452.1,
+        461.34,
+        131.34,
+        9.9
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          685,
+          699,
+          199,
+          15
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f36",
+      "page": 2,
+      "bbox": [
+        31.68,
+        480.48,
+        553.08,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          48,
+          728,
+          838,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f39-name",
+      "page": 2,
+      "bbox": [
+        165.0,
+        627.66,
+        99.0,
+        11.22
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          250,
+          951,
+          150,
+          17
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f39-address",
+      "page": 2,
+      "bbox": [
+        165.0,
+        641.52,
+        99.0,
+        11.22
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          250,
+          972,
+          150,
+          17
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f39-suite",
+      "page": 2,
+      "bbox": [
+        165.0,
+        654.06,
+        99.0,
+        11.22
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          250,
+          991,
+          150,
+          17
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f39-locality",
+      "page": 2,
+      "bbox": [
+        165.0,
+        666.6,
+        99.0,
+        11.88
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          250,
+          1010,
+          150,
+          18
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f40",
+      "page": 2,
+      "bbox": [
+        268.62,
+        623.04,
+        125.4,
+        23.76
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          407,
+          944,
+          190,
+          36
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f41",
+      "page": 2,
+      "bbox": [
+        400.62,
+        645.48,
+        184.8,
+        2.64
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          607,
+          978,
+          280,
+          4
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f42",
+      "page": 2,
+      "bbox": [
+        269.28,
+        656.7,
+        188.76,
+        22.44
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          408,
+          995,
+          286,
+          34
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f43-charge",
+      "page": 2,
+      "bbox": [
+        532.62,
+        651.42,
+        48.84,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          807,
+          987,
+          74,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f43-paid",
+      "page": 2,
+      "bbox": [
+        531.3,
+        660.0,
+        50.16,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          805,
+          1000,
+          76,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f43-balance",
+      "page": 2,
+      "bbox": [
+        531.96,
+        668.58,
+        49.5,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          806,
+          1013,
+          75,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f44",
+      "page": 2,
+      "bbox": [
+        31.02,
+        689.04,
+        233.64,
+        11.22
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          47,
+          1044,
+          354,
+          17
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f45",
+      "page": 2,
+      "bbox": [
+        268.62,
+        689.04,
+        189.42,
+        11.22
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          407,
+          1044,
+          287,
+          17
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f46",
+      "page": 2,
+      "bbox": [
+        462.66,
+        689.04,
+        122.1,
+        11.22
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          701,
+          1044,
+          185,
+          17
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f30-yes",
+      "page": 2,
+      "bbox": [
+        467.94,
+        415.8,
+        7.92,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          709,
+          630,
+          12,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f37-1",
+      "page": 2,
+      "bbox": [
+        37.62,
+        498.96,
+        547.8,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          57,
+          756,
+          830,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f37-2",
+      "page": 2,
+      "bbox": [
+        37.62,
+        507.54,
+        547.8,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          57,
+          769,
+          830,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f37-3",
+      "page": 2,
+      "bbox": [
+        37.62,
+        516.12,
+        547.8,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          57,
+          782,
+          830,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f37-4",
+      "page": 2,
+      "bbox": [
+        37.62,
+        524.7,
+        547.8,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          57,
+          795,
+          830,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-1-date",
+      "page": 2,
+      "bbox": [
+        30.36,
+        572.22,
+        37.62,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          46,
+          867,
+          57,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-1-place",
+      "page": 2,
+      "bbox": [
+        70.62,
+        572.22,
+        34.98,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          107,
+          867,
+          53,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-1-procedure",
+      "page": 2,
+      "bbox": [
+        108.24,
+        572.22,
+        54.12,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          164,
+          867,
+          82,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-1-description",
+      "page": 2,
+      "bbox": [
+        165.0,
+        572.22,
+        231.66,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          250,
+          867,
+          351,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-1-charge",
+      "page": 2,
+      "bbox": [
+        399.3,
+        572.22,
+        57.42,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          605,
+          867,
+          87,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-1-units",
+      "page": 2,
+      "bbox": [
+        459.36,
+        572.22,
+        35.64,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          696,
+          867,
+          54,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-1-diagnosis",
+      "page": 2,
+      "bbox": [
+        497.64,
+        572.22,
+        87.78,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          754,
+          867,
+          133,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-2-date",
+      "page": 2,
+      "bbox": [
+        30.36,
+        583.44,
+        37.62,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          46,
+          884,
+          57,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-2-place",
+      "page": 2,
+      "bbox": [
+        70.62,
+        583.44,
+        34.98,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          107,
+          884,
+          53,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-2-procedure",
+      "page": 2,
+      "bbox": [
+        108.24,
+        583.44,
+        54.12,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          164,
+          884,
+          82,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-2-description",
+      "page": 2,
+      "bbox": [
+        165.0,
+        583.44,
+        231.66,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          250,
+          884,
+          351,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-2-charge",
+      "page": 2,
+      "bbox": [
+        399.3,
+        583.44,
+        57.42,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          605,
+          884,
+          87,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-2-units",
+      "page": 2,
+      "bbox": [
+        459.36,
+        583.44,
+        35.64,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          696,
+          884,
+          54,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-2-diagnosis",
+      "page": 2,
+      "bbox": [
+        497.64,
+        583.44,
+        87.78,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          754,
+          884,
+          133,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-3-date",
+      "page": 2,
+      "bbox": [
+        30.36,
+        594.0,
+        37.62,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          46,
+          900,
+          57,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-3-place",
+      "page": 2,
+      "bbox": [
+        70.62,
+        594.0,
+        34.98,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          107,
+          900,
+          53,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-3-procedure",
+      "page": 2,
+      "bbox": [
+        108.24,
+        594.0,
+        54.12,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          164,
+          900,
+          82,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-3-description",
+      "page": 2,
+      "bbox": [
+        165.0,
+        594.0,
+        231.66,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          250,
+          900,
+          351,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-3-charge",
+      "page": 2,
+      "bbox": [
+        399.3,
+        594.0,
+        57.42,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          605,
+          900,
+          87,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-3-units",
+      "page": 2,
+      "bbox": [
+        459.36,
+        594.0,
+        35.64,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          696,
+          900,
+          54,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-3-diagnosis",
+      "page": 2,
+      "bbox": [
+        497.64,
+        594.0,
+        87.78,
+        8.58
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          754,
+          900,
+          133,
+          13
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-4-date",
+      "page": 2,
+      "bbox": [
+        30.36,
+        605.22,
+        37.62,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          46,
+          917,
+          57,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-4-place",
+      "page": 2,
+      "bbox": [
+        70.62,
+        605.22,
+        34.98,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          107,
+          917,
+          53,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-4-procedure",
+      "page": 2,
+      "bbox": [
+        108.24,
+        605.22,
+        54.12,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          164,
+          917,
+          82,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-4-description",
+      "page": 2,
+      "bbox": [
+        165.0,
+        605.22,
+        231.66,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          250,
+          917,
+          351,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-4-charge",
+      "page": 2,
+      "bbox": [
+        399.3,
+        605.22,
+        57.42,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          605,
+          917,
+          87,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-4-units",
+      "page": 2,
+      "bbox": [
+        459.36,
+        605.22,
+        35.64,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          696,
+          917,
+          54,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "r-f38-4-diagnosis",
+      "page": 2,
+      "bbox": [
+        497.64,
+        605.22,
+        87.78,
+        7.92
+      ],
+      "role": "answer_target",
+      "geometryOrigin": "model_proposed",
+      "sourceTransform": {
+        "inputFrame": "image_pixels",
+        "inputArtifactSha256": "2219657e65b5bdda8c82ee7a607683847aab9d6ab14d8ebe90671e6afc3d6037",
+        "inputBBox": [
+          754,
+          917,
+          133,
+          12
+        ],
+        "toPdf": [
+          0.66,
+          0,
+          0,
+          0.66,
+          0,
+          0
+        ]
+      },
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    }
+  ],
+  "textSources": [
+    {
+      "id": "text-1",
+      "page": 1,
+      "sha256": "bc73a829a764d2ac66b4a6a996d63853d49e72fbe139e0462591e4ab1d386931",
+      "artifactRef": "native-page-1.txt",
+      "producer": {
+        "name": "Poppler pdftotext -layout with collapsed Unicode whitespace",
+        "version": "26.01.0"
+      },
+      "kind": "native_pdf_text"
+    },
+    {
+      "id": "text-2",
+      "page": 2,
+      "sha256": "04557ec37eefc79833a13a826837c03308fb411db6a019353d393f6815abaa1e",
+      "artifactRef": "native-page-2.txt",
+      "producer": {
+        "name": "Poppler pdftotext -layout with collapsed Unicode whitespace",
+        "version": "26.01.0"
+      },
+      "kind": "native_pdf_text"
+    },
+    {
+      "id": "text-3",
+      "page": 3,
+      "sha256": "6858599ea3b9cc6acf4856e8d927a7ef45949e99baaa745782e8b8734c873c0e",
+      "artifactRef": "native-page-3.txt",
+      "producer": {
+        "name": "Poppler pdftotext -layout with collapsed Unicode whitespace",
+        "version": "26.01.0"
+      },
+      "kind": "native_pdf_text"
+    }
+  ],
+  "fields": [
+    {
+      "id": "p1-signature",
+      "label": "Firma de empleado",
+      "type": "signature",
+      "evidenceIds": [
+        "e-p1-signature"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "sign",
+          "evidenceIds": [
+            "e-employee-signature"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-p1-signature"
+      ]
+    },
+    {
+      "id": "p1-date",
+      "label": "Fecha de la firma del empleado",
+      "type": "date",
+      "evidenceIds": [
+        "e-p1-date"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee-signature"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-p1-date"
+      ]
+    },
+    {
+      "id": "f01",
+      "label": "Nombre del empleador",
+      "type": "string",
+      "evidenceIds": [
+        "e-f01"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-f01"
+      ]
+    },
+    {
+      "id": "f02",
+      "label": "Número de grupo/póliza",
+      "type": "string",
+      "evidenceIds": [
+        "e-f02"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-f02"
+      ]
+    },
+    {
+      "id": "f03",
+      "label": "Número de identificación de Aetna del empleado",
+      "type": "string",
+      "evidenceIds": [
+        "e-f03"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-f03"
+      ]
+    },
+    {
+      "id": "f04",
+      "label": "Nombre del empleado",
+      "type": "string",
+      "evidenceIds": [
+        "e-f04"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-f04"
+      ]
+    },
+    {
+      "id": "f05",
+      "label": "Fecha de nacimiento del empleado",
+      "type": "date",
+      "evidenceIds": [
+        "e-f05"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-f05"
+      ]
+    },
+    {
+      "id": "f06-date",
+      "label": "Fecha de jubilación",
+      "type": "date",
+      "evidenceIds": [
+        "e-f06-date"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-f06-date"
+      ]
+    },
+    {
+      "id": "f07",
+      "label": "Dirección del empleado",
+      "type": "string",
+      "evidenceIds": [
+        "e-f07"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-f07"
+      ]
+    },
+    {
+      "id": "f08",
+      "label": "Número de teléfono durante el día del empleado",
+      "type": "string",
+      "evidenceIds": [
+        "e-f08"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "regionIds": [
+        "r-f08"
+      ]
+    },
+    {
+      "id": "f09",
+      "label": "Nombre del paciente",
+      "type": "string",
+      "evidenceIds": [
+        "e-f09"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f09"
+      ]
+    },
+    {
+      "id": "f10",
+      "label": "Número de identificación de Aetna del paciente",
+      "type": "string",
+      "evidenceIds": [
+        "e-f10"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f10"
+      ]
+    },
+    {
+      "id": "f11",
+      "label": "Fecha de nacimiento del paciente",
+      "type": "date",
+      "evidenceIds": [
+        "e-f11"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f11"
+      ]
+    },
+    {
+      "id": "f13",
+      "label": "Dirección del paciente",
+      "type": "string",
+      "evidenceIds": [
+        "e-f13"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f13"
+      ]
+    },
+    {
+      "id": "f17",
+      "label": "Nombre y dirección del empleador del paciente",
+      "type": "string",
+      "evidenceIds": [
+        "e-f17"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f17"
+      ]
+    },
+    {
+      "id": "f18-date",
+      "label": "Fecha del accidente",
+      "type": "date",
+      "evidenceIds": [
+        "e-f18-date"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f18-date"
+      ]
+    },
+    {
+      "id": "f18-time",
+      "label": "Hora del accidente",
+      "type": "time",
+      "evidenceIds": [
+        "e-f18-time"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f18-time"
+      ]
+    },
+    {
+      "id": "f06",
+      "label": "Estado laboral del empleado",
+      "type": "choice",
+      "evidenceIds": [
+        "e-f06"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "options": [
+        {
+          "id": "active",
+          "label": "Activo",
+          "regionIds": [
+            "r-f06-active"
+          ],
+          "evidenceIds": [
+            "e-f06"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        },
+        {
+          "id": "retired",
+          "label": "Jubilado",
+          "regionIds": [
+            "r-f06-retired"
+          ],
+          "evidenceIds": [
+            "e-f06"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f07-new",
+      "label": "Dirección nueva",
+      "type": "boolean",
+      "evidenceIds": [
+        "e-f07-new"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "employee"
+      ],
+      "options": [
+        {
+          "id": "yes",
+          "label": "Dirección nueva",
+          "regionIds": [
+            "r-f07-new-yes"
+          ],
+          "evidenceIds": [
+            "e-f07-new"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": true
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f12",
+      "label": "Relación del paciente con el empleado",
+      "type": "choice",
+      "evidenceIds": [
+        "e-f12"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "options": [
+        {
+          "id": "employee",
+          "label": "Empleado",
+          "regionIds": [
+            "r-f12-employee"
+          ],
+          "evidenceIds": [
+            "e-f12"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        },
+        {
+          "id": "spouse",
+          "label": "Cónyuge",
+          "regionIds": [
+            "r-f12-spouse"
+          ],
+          "evidenceIds": [
+            "e-f12"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        },
+        {
+          "id": "child",
+          "label": "Hijo(a)",
+          "regionIds": [
+            "r-f12-child"
+          ],
+          "evidenceIds": [
+            "e-f12"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        },
+        {
+          "id": "other",
+          "label": "Otra",
+          "regionIds": [
+            "r-f12-other"
+          ],
+          "evidenceIds": [
+            "e-f12"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f14",
+      "label": "Sexo del paciente",
+      "type": "choice",
+      "evidenceIds": [
+        "e-f14"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "options": [
+        {
+          "id": "male",
+          "label": "Masculino",
+          "regionIds": [
+            "r-f14-male"
+          ],
+          "evidenceIds": [
+            "e-f14"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        },
+        {
+          "id": "female",
+          "label": "Femenino",
+          "regionIds": [
+            "r-f14-female"
+          ],
+          "evidenceIds": [
+            "e-f14"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f15",
+      "label": "Estado civil del paciente",
+      "type": "choice",
+      "evidenceIds": [
+        "e-f15"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "options": [
+        {
+          "id": "married",
+          "label": "Casado(a)",
+          "regionIds": [
+            "r-f15-married"
+          ],
+          "evidenceIds": [
+            "e-f15"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        },
+        {
+          "id": "single",
+          "label": "Soltero(a)",
+          "regionIds": [
+            "r-f15-single"
+          ],
+          "evidenceIds": [
+            "e-f15"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f16",
+      "label": "¿El paciente está empleado?",
+      "type": "boolean",
+      "evidenceIds": [
+        "e-f16"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "options": [
+        {
+          "id": "no",
+          "label": "No",
+          "regionIds": [
+            "r-f16-no"
+          ],
+          "evidenceIds": [
+            "e-f16"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": false
+        },
+        {
+          "id": "yes",
+          "label": "Sí",
+          "regionIds": [
+            "r-f16-yes"
+          ],
+          "evidenceIds": [
+            "e-f16"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": true
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f18",
+      "label": "¿El reclamo está relacionado con un accidente?",
+      "type": "boolean",
+      "evidenceIds": [
+        "e-f18"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "options": [
+        {
+          "id": "no",
+          "label": "No",
+          "regionIds": [
+            "r-f18-no"
+          ],
+          "evidenceIds": [
+            "e-f18"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": false
+        },
+        {
+          "id": "yes",
+          "label": "Sí",
+          "regionIds": [
+            "r-f18-yes"
+          ],
+          "evidenceIds": [
+            "e-f18"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": true
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f18-period",
+      "label": "Período de la hora del accidente",
+      "type": "choice",
+      "evidenceIds": [
+        "e-f18-period"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "options": [
+        {
+          "id": "am",
+          "label": "a.m.",
+          "regionIds": [
+            "r-f18-period-am"
+          ],
+          "evidenceIds": [
+            "e-f18-period"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        },
+        {
+          "id": "pm",
+          "label": "p.m.",
+          "regionIds": [
+            "r-f18-period-pm"
+          ],
+          "evidenceIds": [
+            "e-f18-period"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f19",
+      "label": "¿El reclamo está relacionado con el empleo?",
+      "type": "boolean",
+      "evidenceIds": [
+        "e-f19"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "options": [
+        {
+          "id": "no",
+          "label": "No",
+          "regionIds": [
+            "r-f19-no"
+          ],
+          "evidenceIds": [
+            "e-f19"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": false
+        },
+        {
+          "id": "yes",
+          "label": "Sí",
+          "regionIds": [
+            "r-f19-yes"
+          ],
+          "evidenceIds": [
+            "e-f19"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": true
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f20",
+      "label": "¿Hay otra cobertura?",
+      "type": "boolean",
+      "evidenceIds": [
+        "e-f20"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "options": [
+        {
+          "id": "no",
+          "label": "No",
+          "regionIds": [
+            "r-f20-no"
+          ],
+          "evidenceIds": [
+            "e-f20"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": false
+        },
+        {
+          "id": "yes",
+          "label": "Sí",
+          "regionIds": [
+            "r-f20-yes"
+          ],
+          "evidenceIds": [
+            "e-f20"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": true
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f21",
+      "label": "Titular, números y compañía de la otra póliza",
+      "type": "string",
+      "evidenceIds": [
+        "e-f21"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "other-plan-member"
+      ],
+      "regionIds": [
+        "r-f21"
+      ]
+    },
+    {
+      "id": "f22",
+      "label": "Número de identificación del miembro",
+      "type": "string",
+      "evidenceIds": [
+        "e-f22"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "other-plan-member"
+      ],
+      "regionIds": [
+        "r-f22"
+      ]
+    },
+    {
+      "id": "f23",
+      "label": "Nombre del miembro",
+      "type": "string",
+      "evidenceIds": [
+        "e-f23"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "other-plan-member"
+      ],
+      "regionIds": [
+        "r-f23"
+      ]
+    },
+    {
+      "id": "f24",
+      "label": "Fecha de nacimiento del miembro",
+      "type": "date",
+      "evidenceIds": [
+        "e-f24"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "employee",
+          "action": "fill",
+          "evidenceIds": [
+            "e-employee"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "other-plan-member"
+      ],
+      "regionIds": [
+        "r-f24"
+      ]
+    },
+    {
+      "id": "f25-sign",
+      "label": "Firma del paciente o de la persona autorizada",
+      "type": "signature",
+      "evidenceIds": [
+        "e-f25-sign"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "patient-or-authorized",
+          "action": "sign",
+          "evidenceIds": [
+            "e-authorized-signer"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f25-sign"
+      ]
+    },
+    {
+      "id": "f25-date",
+      "label": "Fecha de la firma",
+      "type": "date",
+      "evidenceIds": [
+        "e-f25-date"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "patient-or-authorized",
+          "action": "fill",
+          "evidenceIds": [
+            "e-authorized-signer"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f25-date"
+      ]
+    },
+    {
+      "id": "f26-sign",
+      "label": "Firma del paciente o de la persona autorizada",
+      "type": "signature",
+      "evidenceIds": [
+        "e-f26-sign"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "patient-or-authorized",
+          "action": "sign",
+          "evidenceIds": [
+            "e-authorized-signer"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f26-sign"
+      ]
+    },
+    {
+      "id": "f26-date",
+      "label": "Fecha de la firma",
+      "type": "date",
+      "evidenceIds": [
+        "e-f26-date"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "patient-or-authorized",
+          "action": "fill",
+          "evidenceIds": [
+            "e-authorized-signer"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f26-date"
+      ]
+    },
+    {
+      "id": "f27",
+      "label": "Fecha de enfermedad, lesión o embarazo",
+      "type": "date",
+      "evidenceIds": [
+        "e-f27"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f27"
+      ]
+    },
+    {
+      "id": "f28",
+      "label": "Fecha de la primera consulta",
+      "type": "date",
+      "evidenceIds": [
+        "e-f28"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f28"
+      ]
+    },
+    {
+      "id": "f29",
+      "label": "Fechas de enfermedades o lesiones similares",
+      "type": "string",
+      "evidenceIds": [
+        "e-f29"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f29"
+      ]
+    },
+    {
+      "id": "f31",
+      "label": "Fecha de reincorporación al trabajo",
+      "type": "date",
+      "evidenceIds": [
+        "e-f31"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f31"
+      ]
+    },
+    {
+      "id": "f32-start",
+      "label": "Inicio de incapacidad total",
+      "type": "date",
+      "evidenceIds": [
+        "e-f32-start"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f32-start"
+      ]
+    },
+    {
+      "id": "f32-end",
+      "label": "Fin de incapacidad total",
+      "type": "date",
+      "evidenceIds": [
+        "e-f32-end"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f32-end"
+      ]
+    },
+    {
+      "id": "f33-start",
+      "label": "Inicio de incapacidad parcial",
+      "type": "date",
+      "evidenceIds": [
+        "e-f33-start"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f33-start"
+      ]
+    },
+    {
+      "id": "f33-end",
+      "label": "Fin de incapacidad parcial",
+      "type": "date",
+      "evidenceIds": [
+        "e-f33-end"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f33-end"
+      ]
+    },
+    {
+      "id": "f34",
+      "label": "Nombre del médico que remite",
+      "type": "string",
+      "evidenceIds": [
+        "e-f34"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "regionIds": [
+        "r-f34"
+      ]
+    },
+    {
+      "id": "f35-admit",
+      "label": "Fecha de admisión",
+      "type": "date",
+      "evidenceIds": [
+        "e-f35-admit"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f35-admit"
+      ]
+    },
+    {
+      "id": "f35-discharge",
+      "label": "Fecha de alta",
+      "type": "date",
+      "evidenceIds": [
+        "e-f35-discharge"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f35-discharge"
+      ]
+    },
+    {
+      "id": "f36",
+      "label": "Nombre y dirección del centro de servicio",
+      "type": "string",
+      "evidenceIds": [
+        "e-f36"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "provider"
+      ],
+      "regionIds": [
+        "r-f36"
+      ]
+    },
+    {
+      "id": "f39-name",
+      "label": "Nombre del médico",
+      "type": "string",
+      "evidenceIds": [
+        "e-f39-name"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "provider"
+      ],
+      "regionIds": [
+        "r-f39-name"
+      ]
+    },
+    {
+      "id": "f39-address",
+      "label": "Dirección del médico",
+      "type": "string",
+      "evidenceIds": [
+        "e-f39-address"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "provider"
+      ],
+      "regionIds": [
+        "r-f39-address"
+      ]
+    },
+    {
+      "id": "f39-suite",
+      "label": "Suite del apartamento",
+      "type": "string",
+      "evidenceIds": [
+        "e-f39-suite"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "provider"
+      ],
+      "regionIds": [
+        "r-f39-suite"
+      ]
+    },
+    {
+      "id": "f39-locality",
+      "label": "Ciudad, Estado, Código postal",
+      "type": "string",
+      "evidenceIds": [
+        "e-f39-locality"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "provider"
+      ],
+      "regionIds": [
+        "r-f39-locality"
+      ]
+    },
+    {
+      "id": "f40",
+      "label": "Número de teléfono del médico",
+      "type": "string",
+      "evidenceIds": [
+        "e-f40"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "provider"
+      ],
+      "regionIds": [
+        "r-f40"
+      ]
+    },
+    {
+      "id": "f41",
+      "label": "Número de identificación de contribuyente",
+      "type": "string",
+      "evidenceIds": [
+        "e-f41"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "provider"
+      ],
+      "regionIds": [
+        "r-f41"
+      ]
+    },
+    {
+      "id": "f42",
+      "label": "Número de cuenta del paciente",
+      "type": "string",
+      "evidenceIds": [
+        "e-f42"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f42"
+      ]
+    },
+    {
+      "id": "f43-charge",
+      "label": "Cargo total",
+      "type": "number",
+      "evidenceIds": [
+        "e-f43-charge"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "regionIds": [
+        "r-f43-charge"
+      ]
+    },
+    {
+      "id": "f43-paid",
+      "label": "Monto pagado",
+      "type": "number",
+      "evidenceIds": [
+        "e-f43-paid"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "regionIds": [
+        "r-f43-paid"
+      ]
+    },
+    {
+      "id": "f43-balance",
+      "label": "Saldo adeudado",
+      "type": "number",
+      "evidenceIds": [
+        "e-f43-balance"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "regionIds": [
+        "r-f43-balance"
+      ]
+    },
+    {
+      "id": "f44",
+      "label": "Firma del médico o proveedor",
+      "type": "signature",
+      "evidenceIds": [
+        "e-f44"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "sign",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "provider"
+      ],
+      "regionIds": [
+        "r-f44"
+      ]
+    },
+    {
+      "id": "f45",
+      "label": "Identificador nacional del proveedor",
+      "type": "string",
+      "evidenceIds": [
+        "e-f45"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "provider"
+      ],
+      "regionIds": [
+        "r-f45"
+      ]
+    },
+    {
+      "id": "f46",
+      "label": "Fecha de la firma del médico o proveedor",
+      "type": "date",
+      "evidenceIds": [
+        "e-f46"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "regionIds": [
+        "r-f46"
+      ]
+    },
+    {
+      "id": "f30",
+      "label": "Emergencia",
+      "type": "boolean",
+      "evidenceIds": [
+        "e-f30"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "options": [
+        {
+          "id": "yes",
+          "label": "Emergencia",
+          "regionIds": [
+            "r-f30-yes"
+          ],
+          "evidenceIds": [
+            "e-f30"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          },
+          "value": true
+        }
+      ],
+      "selection": {
+        "mode": "unknown",
+        "evidenceIds": []
+      }
+    },
+    {
+      "id": "f37-1",
+      "label": "Diagnóstico 1",
+      "type": "string",
+      "evidenceIds": [
+        "e-f37-1"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f37-1"
+      ]
+    },
+    {
+      "id": "f37-2",
+      "label": "Diagnóstico 2",
+      "type": "string",
+      "evidenceIds": [
+        "e-f37-2"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f37-2"
+      ]
+    },
+    {
+      "id": "f37-3",
+      "label": "Diagnóstico 3",
+      "type": "string",
+      "evidenceIds": [
+        "e-f37-3"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f37-3"
+      ]
+    },
+    {
+      "id": "f37-4",
+      "label": "Diagnóstico 4",
+      "type": "string",
+      "evidenceIds": [
+        "e-f37-4"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f37-4"
+      ]
+    },
+    {
+      "id": "f38-1-date",
+      "label": "Fecha del servicio",
+      "type": "date",
+      "evidenceIds": [
+        "e-f38-1-date"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-1-date"
+      ]
+    },
+    {
+      "id": "f38-1-place",
+      "label": "Lugar de servicio",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-1-place"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-1-place"
+      ]
+    },
+    {
+      "id": "f38-1-procedure",
+      "label": "Código de procedimiento",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-1-procedure"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-1-procedure"
+      ]
+    },
+    {
+      "id": "f38-1-description",
+      "label": "Descripción del servicio",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-1-description"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-1-description"
+      ]
+    },
+    {
+      "id": "f38-1-charge",
+      "label": "Cargos",
+      "type": "number",
+      "evidenceIds": [
+        "e-f38-1-charge"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-1-charge"
+      ]
+    },
+    {
+      "id": "f38-1-units",
+      "label": "Días o unidades",
+      "type": "number",
+      "evidenceIds": [
+        "e-f38-1-units"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-1-units"
+      ]
+    },
+    {
+      "id": "f38-1-diagnosis",
+      "label": "Código de diagnóstico",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-1-diagnosis"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-1-diagnosis"
+      ]
+    },
+    {
+      "id": "f38-2-date",
+      "label": "Fecha del servicio",
+      "type": "date",
+      "evidenceIds": [
+        "e-f38-2-date"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-2-date"
+      ]
+    },
+    {
+      "id": "f38-2-place",
+      "label": "Lugar de servicio",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-2-place"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-2-place"
+      ]
+    },
+    {
+      "id": "f38-2-procedure",
+      "label": "Código de procedimiento",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-2-procedure"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-2-procedure"
+      ]
+    },
+    {
+      "id": "f38-2-description",
+      "label": "Descripción del servicio",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-2-description"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-2-description"
+      ]
+    },
+    {
+      "id": "f38-2-charge",
+      "label": "Cargos",
+      "type": "number",
+      "evidenceIds": [
+        "e-f38-2-charge"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-2-charge"
+      ]
+    },
+    {
+      "id": "f38-2-units",
+      "label": "Días o unidades",
+      "type": "number",
+      "evidenceIds": [
+        "e-f38-2-units"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-2-units"
+      ]
+    },
+    {
+      "id": "f38-2-diagnosis",
+      "label": "Código de diagnóstico",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-2-diagnosis"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-2-diagnosis"
+      ]
+    },
+    {
+      "id": "f38-3-date",
+      "label": "Fecha del servicio",
+      "type": "date",
+      "evidenceIds": [
+        "e-f38-3-date"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-3-date"
+      ]
+    },
+    {
+      "id": "f38-3-place",
+      "label": "Lugar de servicio",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-3-place"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-3-place"
+      ]
+    },
+    {
+      "id": "f38-3-procedure",
+      "label": "Código de procedimiento",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-3-procedure"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-3-procedure"
+      ]
+    },
+    {
+      "id": "f38-3-description",
+      "label": "Descripción del servicio",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-3-description"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-3-description"
+      ]
+    },
+    {
+      "id": "f38-3-charge",
+      "label": "Cargos",
+      "type": "number",
+      "evidenceIds": [
+        "e-f38-3-charge"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-3-charge"
+      ]
+    },
+    {
+      "id": "f38-3-units",
+      "label": "Días o unidades",
+      "type": "number",
+      "evidenceIds": [
+        "e-f38-3-units"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-3-units"
+      ]
+    },
+    {
+      "id": "f38-3-diagnosis",
+      "label": "Código de diagnóstico",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-3-diagnosis"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-3-diagnosis"
+      ]
+    },
+    {
+      "id": "f38-4-date",
+      "label": "Fecha del servicio",
+      "type": "date",
+      "evidenceIds": [
+        "e-f38-4-date"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-4-date"
+      ]
+    },
+    {
+      "id": "f38-4-place",
+      "label": "Lugar de servicio",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-4-place"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-4-place"
+      ]
+    },
+    {
+      "id": "f38-4-procedure",
+      "label": "Código de procedimiento",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-4-procedure"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-4-procedure"
+      ]
+    },
+    {
+      "id": "f38-4-description",
+      "label": "Descripción del servicio",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-4-description"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-4-description"
+      ]
+    },
+    {
+      "id": "f38-4-charge",
+      "label": "Cargos",
+      "type": "number",
+      "evidenceIds": [
+        "e-f38-4-charge"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-4-charge"
+      ]
+    },
+    {
+      "id": "f38-4-units",
+      "label": "Días o unidades",
+      "type": "number",
+      "evidenceIds": [
+        "e-f38-4-units"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-4-units"
+      ]
+    },
+    {
+      "id": "f38-4-diagnosis",
+      "label": "Código de diagnóstico",
+      "type": "string",
+      "evidenceIds": [
+        "e-f38-4-diagnosis"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "responsibilities": [
+        {
+          "actorId": "provider",
+          "action": "fill",
+          "evidenceIds": [
+            "e-provider"
+          ],
+          "assessment": {
+            "certainty": "uncertain",
+            "reviewState": "proposed"
+          }
+        }
+      ],
+      "subjectIds": [
+        "patient"
+      ],
+      "regionIds": [
+        "r-f38-4-diagnosis"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-employee",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 130,
+        "end": 165
+      },
+      "quote": "DEBE SER COMPLETADO POR EL EMPLEADO",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-provider",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 2977,
+        "end": 3022
+      },
+      "quote": "DEBE SER COMPLETADO POR EL MÉDICO O PROVEEDOR",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-authorized-signer",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 2794,
+        "end": 2839
+      },
+      "quote": "Firma del paciente o de la persona autorizada",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-employee-signature",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-1",
+        "start": 10342,
+        "end": 10360
+      },
+      "quote": "Firma de empleado:",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-p1-signature",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-1",
+        "start": 10342,
+        "end": 10360
+      },
+      "quote": "Firma de empleado:",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-p1-date",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-1",
+        "start": 10361,
+        "end": 10380
+      },
+      "quote": "Fecha (MM/DD/AAAA):",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f01",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 166,
+        "end": 189
+      },
+      "quote": "1. Nombre del empleador",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f02",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 190,
+        "end": 215
+      },
+      "quote": "2. Número de grupo/póliza",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f03",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 216,
+        "end": 256
+      },
+      "quote": "3. Número de identificación de Aetna del",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f04",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 257,
+        "end": 279
+      },
+      "quote": "4. Nombre del empleado",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f05",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 280,
+        "end": 315
+      },
+      "quote": "5. Fecha de nacimiento del empleado",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f06-date",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 473,
+        "end": 492
+      },
+      "quote": "Fecha de jubilación",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f07",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 357,
+        "end": 382
+      },
+      "quote": "7. Dirección del empleado",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f08",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 423,
+        "end": 472
+      },
+      "quote": "8. Número de teléfono durante el día del empleado",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f09",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 497,
+        "end": 519
+      },
+      "quote": "9. Nombre del paciente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f10",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 520,
+        "end": 570
+      },
+      "quote": "10. Número de identificación de Aetna del paciente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f11",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 571,
+        "end": 607
+      },
+      "quote": "11. Fecha de nacimiento del paciente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f13",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 693,
+        "end": 719
+      },
+      "quote": "13. Dirección del paciente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f17",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 925,
+        "end": 961
+      },
+      "quote": "17. Nombre y dirección del empleador",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f18-date",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 1094,
+        "end": 1119
+      },
+      "quote": "En caso afirmativo, fecha",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f18-time",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 1114,
+        "end": 1134
+      },
+      "quote": "fecha hora a.m. p.m.",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f06",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 338,
+        "end": 356
+      },
+      "quote": "6. Activo Jubilado",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f07-new",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 407,
+        "end": 422
+      },
+      "quote": "Dirección nueva",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f12",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 608,
+        "end": 649
+      },
+      "quote": "12. Relación del paciente con el empleado",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f14",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 757,
+        "end": 778
+      },
+      "quote": "14. Sexo del paciente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f15",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 863,
+        "end": 892
+      },
+      "quote": "15. Estado civil del paciente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f16",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 893,
+        "end": 924
+      },
+      "quote": "16. ¿El paciente está empleado?",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f18",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 989,
+        "end": 1039
+      },
+      "quote": "18. ¿El reclamo está relacionado con un accidente?",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f18-period",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 1125,
+        "end": 1134
+      },
+      "quote": "a.m. p.m.",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f19",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 1040,
+        "end": 1087
+      },
+      "quote": "19. ¿El reclamo está relacionado con el empleo?",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f20",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 1141,
+        "end": 1187
+      },
+      "quote": "20. ¿Los gastos de algún miembro de la familia",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f21",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 1250,
+        "end": 1272
+      },
+      "quote": "21. En caso afirmativo",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f22",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 1573,
+        "end": 1618
+      },
+      "quote": "22. Número de identificación (ID) del miembro",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f23",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 1619,
+        "end": 1641
+      },
+      "quote": "23. Nombre del miembro",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f24",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 1642,
+        "end": 1677
+      },
+      "quote": "24. Fecha de nacimiento del miembro",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f25-sign",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 2794,
+        "end": 2839
+      },
+      "quote": "Firma del paciente o de la persona autorizada",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f25-date",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 2794,
+        "end": 2839
+      },
+      "quote": "Firma del paciente o de la persona autorizada",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f26-sign",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 2925,
+        "end": 2970
+      },
+      "quote": "Firma del paciente o de la persona autorizada",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f26-date",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 2925,
+        "end": 2970
+      },
+      "quote": "Firma del paciente o de la persona autorizada",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f27",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3023,
+        "end": 3049
+      },
+      "quote": "27. Fecha de la enfermedad",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f28",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3068,
+        "end": 3100
+      },
+      "quote": "28. Fecha de la primera consulta",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f29",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3110,
+        "end": 3157
+      },
+      "quote": "29. Si el paciente tuvo enfermedades o lesiones",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f31",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3292,
+        "end": 3333
+      },
+      "quote": "31. Fecha de reincorporación del paciente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f32-start",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3337,
+        "end": 3367
+      },
+      "quote": "32. Fecha de incapacidad total",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f32-end",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3337,
+        "end": 3367
+      },
+      "quote": "32. Fecha de incapacidad total",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f33-start",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3368,
+        "end": 3400
+      },
+      "quote": "33. Fecha de incapacidad parcial",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f33-end",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3368,
+        "end": 3400
+      },
+      "quote": "33. Fecha de incapacidad parcial",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f34",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3433,
+        "end": 3465
+      },
+      "quote": "34. Nombre del médico que remite",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f35-admit",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3501,
+        "end": 3552
+      },
+      "quote": "35. Para servicios relacionados con hospitalización",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f35-discharge",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3501,
+        "end": 3552
+      },
+      "quote": "35. Para servicios relacionados con hospitalización",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f36",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3602,
+        "end": 3635
+      },
+      "quote": "36. Nombre y dirección del centro",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f39-name",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4041,
+        "end": 4074
+      },
+      "quote": "39. Nombre y dirección del médico",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f39-address",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4041,
+        "end": 4074
+      },
+      "quote": "39. Nombre y dirección del médico",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f39-suite",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4041,
+        "end": 4074
+      },
+      "quote": "39. Nombre y dirección del médico",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f39-locality",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4041,
+        "end": 4074
+      },
+      "quote": "39. Nombre y dirección del médico",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f40",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4099,
+        "end": 4121
+      },
+      "quote": "40. Número de teléfono",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f41",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4122,
+        "end": 4178
+      },
+      "quote": "41. Ingrese el número de identificación de contribuyente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f42",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4368,
+        "end": 4401
+      },
+      "quote": "42. Número de cuenta del paciente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f43-charge",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4402,
+        "end": 4417
+      },
+      "quote": "43. Cargo total",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f43-paid",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4442,
+        "end": 4454
+      },
+      "quote": "Monto pagado",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f43-balance",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4487,
+        "end": 4501
+      },
+      "quote": "Saldo adeudado",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f44",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4504,
+        "end": 4536
+      },
+      "quote": "44. Firma del médico o proveedor",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f45",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4537,
+        "end": 4577
+      },
+      "quote": "45. Identificador nacional del proveedor",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f46",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 4578,
+        "end": 4587
+      },
+      "quote": "46. Fecha",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f30",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3158,
+        "end": 3183
+      },
+      "quote": "30. Si fue una emergencia",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-diagnoses",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3717,
+        "end": 3771
+      },
+      "quote": "37. Diagnóstico o naturaleza de la enfermedad o lesión",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f37-1",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3717,
+        "end": 3771
+      },
+      "quote": "37. Diagnóstico o naturaleza de la enfermedad o lesión",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f37-2",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3717,
+        "end": 3771
+      },
+      "quote": "37. Diagnóstico o naturaleza de la enfermedad o lesión",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f37-3",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3717,
+        "end": 3771
+      },
+      "quote": "37. Diagnóstico o naturaleza de la enfermedad o lesión",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f37-4",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3717,
+        "end": 3771
+      },
+      "quote": "37. Diagnóstico o naturaleza de la enfermedad o lesión",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-services",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3826,
+        "end": 3891
+      },
+      "quote": "38. Procedimientos, servicios médicos, suministros proporcionados",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-1-date",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3892,
+        "end": 3901
+      },
+      "quote": "Fecha del",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-1-place",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3902,
+        "end": 3910
+      },
+      "quote": "Lugar de",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-1-procedure",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3911,
+        "end": 3928
+      },
+      "quote": "Identificación de",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-1-description",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3929,
+        "end": 3953
+      },
+      "quote": "Descripción del servicio",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-1-charge",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3954,
+        "end": 3960
+      },
+      "quote": "Cargos",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-1-units",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3961,
+        "end": 3967
+      },
+      "quote": "Días o",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-1-diagnosis",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3968,
+        "end": 3989
+      },
+      "quote": "Código de diagnóstico",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-2-date",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3892,
+        "end": 3901
+      },
+      "quote": "Fecha del",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-2-place",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3902,
+        "end": 3910
+      },
+      "quote": "Lugar de",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-2-procedure",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3911,
+        "end": 3928
+      },
+      "quote": "Identificación de",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-2-description",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3929,
+        "end": 3953
+      },
+      "quote": "Descripción del servicio",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-2-charge",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3954,
+        "end": 3960
+      },
+      "quote": "Cargos",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-2-units",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3961,
+        "end": 3967
+      },
+      "quote": "Días o",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-2-diagnosis",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3968,
+        "end": 3989
+      },
+      "quote": "Código de diagnóstico",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-3-date",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3892,
+        "end": 3901
+      },
+      "quote": "Fecha del",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-3-place",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3902,
+        "end": 3910
+      },
+      "quote": "Lugar de",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-3-procedure",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3911,
+        "end": 3928
+      },
+      "quote": "Identificación de",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-3-description",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3929,
+        "end": 3953
+      },
+      "quote": "Descripción del servicio",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-3-charge",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3954,
+        "end": 3960
+      },
+      "quote": "Cargos",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-3-units",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3961,
+        "end": 3967
+      },
+      "quote": "Días o",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-3-diagnosis",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3968,
+        "end": 3989
+      },
+      "quote": "Código de diagnóstico",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-4-date",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3892,
+        "end": 3901
+      },
+      "quote": "Fecha del",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-4-place",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3902,
+        "end": 3910
+      },
+      "quote": "Lugar de",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-4-procedure",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3911,
+        "end": 3928
+      },
+      "quote": "Identificación de",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-4-description",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3929,
+        "end": 3953
+      },
+      "quote": "Descripción del servicio",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-4-charge",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3954,
+        "end": 3960
+      },
+      "quote": "Cargos",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-4-units",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3961,
+        "end": 3967
+      },
+      "quote": "Días o",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-f38-4-diagnosis",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-2",
+        "start": 3968,
+        "end": 3989
+      },
+      "quote": "Código de diagnóstico",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-other-coverage-instructions",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-1",
+        "start": 10900,
+        "end": 10936
+      },
+      "quote": "sólo si tiene otra cobertura médica.",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-direct-pay-instructions",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-1",
+        "start": 11039,
+        "end": 11106
+      },
+      "quote": "Si desea que sus beneficios por este reclamo se paguen directamente",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-employee-required",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-1",
+        "start": 10760,
+        "end": 10833
+      },
+      "quote": "Complete desde el punto uno (1) hasta el diecinueve (19) en su totalidad.",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "e-disclosure-required",
+      "anchor": {
+        "kind": "native_text",
+        "textSourceId": "text-1",
+        "start": 10940,
+        "end": 11001
+      },
+      "quote": "Asegúrese de firmar la autorización para divulgar información",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "id": "employee",
+      "label": "Empleado",
+      "kind": "person",
+      "evidenceIds": [
+        "e-employee"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "provider",
+      "label": "Médico o proveedor",
+      "kind": "unknown",
+      "evidenceIds": [
+        "e-provider"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "patient",
+      "label": "Paciente",
+      "kind": "person",
+      "evidenceIds": [
+        "e-authorized-signer"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "patient-or-authorized",
+      "label": "Paciente o persona autorizada",
+      "kind": "unknown",
+      "evidenceIds": [
+        "e-authorized-signer"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "other-plan-member",
+      "label": "Miembro de otro plan",
+      "kind": "person",
+      "evidenceIds": [
+        "e-employee"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "instructions-attestation",
+      "label": "Firma en la página de instrucciones",
+      "kind": "section",
+      "fieldIds": [
+        "p1-signature",
+        "p1-date"
+      ],
+      "groupIds": [],
+      "evidenceIds": [
+        "e-employee-signature"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "employee-section",
+      "label": "Sección del empleado",
+      "kind": "section",
+      "fieldIds": [
+        "f01",
+        "f02",
+        "f03",
+        "f04",
+        "f05",
+        "f06-date",
+        "f07",
+        "f08",
+        "f09",
+        "f10",
+        "f11",
+        "f13",
+        "f17",
+        "f18-date",
+        "f18-time",
+        "f06",
+        "f07-new",
+        "f12",
+        "f14",
+        "f15",
+        "f16",
+        "f18",
+        "f18-period",
+        "f19"
+      ],
+      "groupIds": [
+        "other-coverage-section",
+        "disclosure-section",
+        "direct-pay-section"
+      ],
+      "evidenceIds": [
+        "e-employee"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "provider-section",
+      "label": "Sección del médico o proveedor",
+      "kind": "section",
+      "fieldIds": [
+        "f27",
+        "f28",
+        "f29",
+        "f31",
+        "f32-start",
+        "f32-end",
+        "f33-start",
+        "f33-end",
+        "f34",
+        "f35-admit",
+        "f35-discharge",
+        "f36",
+        "f39-name",
+        "f39-address",
+        "f39-suite",
+        "f39-locality",
+        "f40",
+        "f41",
+        "f42",
+        "f43-charge",
+        "f43-paid",
+        "f43-balance",
+        "f44",
+        "f45",
+        "f46",
+        "f30"
+      ],
+      "groupIds": [
+        "diagnosis-list",
+        "service-table"
+      ],
+      "evidenceIds": [
+        "e-provider"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "other-coverage-section",
+      "label": "Otra cobertura",
+      "kind": "field_group",
+      "fieldIds": [
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+      ],
+      "groupIds": [],
+      "evidenceIds": [
+        "e-employee"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "disclosure-section",
+      "label": "Autorización para divulgar información",
+      "kind": "field_group",
+      "fieldIds": [
+        "f25-sign",
+        "f25-date"
+      ],
+      "groupIds": [],
+      "evidenceIds": [
+        "e-authorized-signer"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "direct-pay-section",
+      "label": "Autorización de pago directo",
+      "kind": "field_group",
+      "fieldIds": [
+        "f26-sign",
+        "f26-date"
+      ],
+      "groupIds": [],
+      "evidenceIds": [
+        "e-authorized-signer"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "diagnosis-list",
+      "label": "Diagnósticos",
+      "kind": "repeated_group",
+      "fieldIds": [
+        "f37-1",
+        "f37-2",
+        "f37-3",
+        "f37-4"
+      ],
+      "groupIds": [],
+      "evidenceIds": [
+        "e-diagnoses"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "service-table",
+      "label": "Procedimientos, servicios médicos, suministros proporcionados",
+      "kind": "table",
+      "fieldIds": [],
+      "groupIds": [
+        "service-row-1",
+        "service-row-2",
+        "service-row-3",
+        "service-row-4"
+      ],
+      "evidenceIds": [
+        "e-services"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "service-row-1",
+      "label": "Fila de servicio 1",
+      "kind": "field_group",
+      "fieldIds": [
+        "f38-1-date",
+        "f38-1-place",
+        "f38-1-procedure",
+        "f38-1-description",
+        "f38-1-charge",
+        "f38-1-units",
+        "f38-1-diagnosis"
+      ],
+      "groupIds": [],
+      "evidenceIds": [
+        "e-services"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "service-row-2",
+      "label": "Fila de servicio 2",
+      "kind": "field_group",
+      "fieldIds": [
+        "f38-2-date",
+        "f38-2-place",
+        "f38-2-procedure",
+        "f38-2-description",
+        "f38-2-charge",
+        "f38-2-units",
+        "f38-2-diagnosis"
+      ],
+      "groupIds": [],
+      "evidenceIds": [
+        "e-services"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "service-row-3",
+      "label": "Fila de servicio 3",
+      "kind": "field_group",
+      "fieldIds": [
+        "f38-3-date",
+        "f38-3-place",
+        "f38-3-procedure",
+        "f38-3-description",
+        "f38-3-charge",
+        "f38-3-units",
+        "f38-3-diagnosis"
+      ],
+      "groupIds": [],
+      "evidenceIds": [
+        "e-services"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "service-row-4",
+      "label": "Fila de servicio 4",
+      "kind": "field_group",
+      "fieldIds": [
+        "f38-4-date",
+        "f38-4-place",
+        "f38-4-procedure",
+        "f38-4-description",
+        "f38-4-charge",
+        "f38-4-units",
+        "f38-4-diagnosis"
+      ],
+      "groupIds": [],
+      "evidenceIds": [
+        "e-services"
+      ],
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    }
+  ],
+  "relationships": [],
+  "rules": [
+    {
+      "id": "rule-accident",
+      "effect": "applicable",
+      "fieldIds": [
+        "f18-date",
+        "f18-time",
+        "f18-period"
+      ],
+      "appliesWhen": {
+        "op": "literal",
+        "value": true
+      },
+      "expression": {
+        "op": "selected",
+        "fieldId": "f18",
+        "optionId": "yes"
+      },
+      "provenance": {
+        "kind": "document-inferred",
+        "evidenceIds": [
+          "e-f18-date"
+        ]
+      },
+      "strength": "mandatory",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "rule-other-plan",
+      "effect": "applicable",
+      "fieldIds": [
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+      ],
+      "appliesWhen": {
+        "op": "literal",
+        "value": true
+      },
+      "expression": {
+        "op": "selected",
+        "fieldId": "f20",
+        "optionId": "yes"
+      },
+      "provenance": {
+        "kind": "document-inferred",
+        "evidenceIds": [
+          "e-other-coverage-instructions",
+          "e-f21"
+        ]
+      },
+      "strength": "mandatory",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "notes": "Item 20 is represented as the gate. Whether its own No box is expected in the no-coverage path is unresolved."
+    },
+    {
+      "id": "rule-retirement",
+      "effect": "applicable",
+      "fieldIds": [
+        "f06-date"
+      ],
+      "appliesWhen": {
+        "op": "literal",
+        "value": true
+      },
+      "expression": {
+        "op": "selected",
+        "fieldId": "f06",
+        "optionId": "retired"
+      },
+      "provenance": {
+        "kind": "document-inferred",
+        "evidenceIds": [
+          "e-f06",
+          "e-f06-date"
+        ]
+      },
+      "strength": "mandatory",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "rule-patient-employer",
+      "effect": "applicable",
+      "fieldIds": [
+        "f17"
+      ],
+      "appliesWhen": {
+        "op": "literal",
+        "value": true
+      },
+      "expression": {
+        "op": "selected",
+        "fieldId": "f16",
+        "optionId": "yes"
+      },
+      "provenance": {
+        "kind": "document-inferred",
+        "evidenceIds": [
+          "e-f16",
+          "e-f17"
+        ]
+      },
+      "strength": "mandatory",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "rule-disclosure-required",
+      "effect": "required",
+      "fieldIds": [
+        "f25-sign"
+      ],
+      "appliesWhen": {
+        "op": "literal",
+        "value": true
+      },
+      "expression": {
+        "op": "literal",
+        "value": true
+      },
+      "provenance": {
+        "kind": "document-inferred",
+        "evidenceIds": [
+          "e-disclosure-required"
+        ]
+      },
+      "strength": "mandatory",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      }
+    },
+    {
+      "id": "rule-employee-basic-required",
+      "effect": "required",
+      "fieldIds": [
+        "f01",
+        "f02",
+        "f03",
+        "f04",
+        "f05",
+        "f06",
+        "f07",
+        "f08",
+        "f09",
+        "f10",
+        "f11",
+        "f12",
+        "f15",
+        "f16",
+        "f18",
+        "f19"
+      ],
+      "appliesWhen": {
+        "op": "literal",
+        "value": true
+      },
+      "expression": {
+        "op": "literal",
+        "value": true
+      },
+      "provenance": {
+        "kind": "document-inferred",
+        "evidenceIds": [
+          "e-employee-required"
+        ]
+      },
+      "strength": "mandatory",
+      "assessment": {
+        "certainty": "uncertain",
+        "reviewState": "proposed"
+      },
+      "notes": "Candidate subset of the blanket instruction. Conditional and explicitly optional entries need separate treatment."
+    }
+  ],
+  "reviewers": [],
+  "reviews": [],
+  "unresolvedIssues": [
+    {
+      "id": "issue-external-facts",
+      "targetIds": [
+        "f13",
+        "f26-sign",
+        "f26-date",
+        "f29",
+        "f30",
+        "f35-admit",
+        "f35-discharge",
+        "f36"
+      ],
+      "description": "Source-supported conditions depend on scenario/attachment facts or address comparison without a corresponding form field. Candidate rules need typed context operands or explicit decisions about which controls express the condition.",
+      "status": "unresolved"
+    },
+    {
+      "id": "issue-other-coverage-gate",
+      "targetIds": [
+        "f20",
+        "rule-other-plan"
+      ],
+      "description": "Employee instructions gate items 20–24 on having other coverage, while item 20 itself includes an explicit No option. Decide whether No is expected or the entire block is omitted.",
+      "status": "unresolved"
+    },
+    {
+      "id": "issue-optional-and-section-obligations",
+      "targetIds": [
+        "f14",
+        "provider-section",
+        "f25-date",
+        "f26-date"
+      ],
+      "description": "Explicit opt-out for patient sex and general instructions to complete numbered items need precedence. Separate attached bills versus completing the provider table. A printed signature target is not authorization for automatic signing.",
+      "status": "unresolved"
+    },
+    {
+      "id": "issue-composites",
+      "targetIds": [
+        "f17",
+        "f21",
+        "f27",
+        "f29",
+        "f36",
+        "f39-locality"
+      ],
+      "description": "Compound-label blanks and repeated dates may warrant composite values or several semantic fields sharing one physical target. Current boxes and types are a review proposal.",
+      "status": "unresolved"
+    },
+    {
+      "id": "issue-table-semantics",
+      "targetIds": [
+        "service-table",
+        "diagnosis-list"
+      ],
+      "description": "Concrete row cells and repeated groups are encoded. Stable column identity, row alignment and possible diagnosis references need a declared representation and scorer.",
+      "status": "unresolved"
+    },
+    {
+      "id": "issue-formats",
+      "targetIds": [
+        "p1-date",
+        "f05",
+        "f11",
+        "f24",
+        "f18-time",
+        "f43-charge",
+        "f43-paid",
+        "f43-balance"
+      ],
+      "description": "Review printed date format versus canonical values and 12-hour time across separate clock and AM/PM controls. Do not assume payer-specific arithmetic policy.",
+      "status": "unresolved"
+    },
+    {
+      "id": "issue-target-boundaries",
+      "targetIds": [
+        "f39-name",
+        "f39-address",
+        "f39-suite",
+        "f39-locality",
+        "f41"
+      ],
+      "description": "Inspect provider address placeholders and the crowded taxpayer-ID cell against the original. The apparent field 41 write area is provisional.",
+      "status": "unresolved"
+    },
+    {
+      "id": "issue-checkboxes",
+      "targetIds": [
+        "f06",
+        "f07-new",
+        "f12",
+        "f14",
+        "f15",
+        "f16",
+        "f18",
+        "f18-period",
+        "f19",
+        "f20",
+        "f30"
+      ],
+      "description": "Option ownership is annotated. Selection counts and blank-versus-false semantics remain open where the printed source does not explicitly settle them.",
+      "status": "unresolved"
+    }
+  ],
+  "scoringExclusions": []
+}
