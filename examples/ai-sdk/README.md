@@ -2,6 +2,8 @@
 
 From the metric-pilot root, run `uv sync --locked`, then activate the environment with `source .venv/bin/activate`. In this directory run `npm ci` and `npm test` (tested with Node 24). The test uses a mock model and the locker PDF. Set `PYTHON` to choose another interpreter with the local metric-pilot package installed.
 
+Run `python contract.py --help` from this directory to list the Python bridge commands. Use `python contract.py COMMAND --help` to see what each command reads and writes.
+
 ## Try Track A offline
 
 After running `npm test`, score the saved locker prediction from this directory:
