@@ -1,4 +1,4 @@
-Recover the executable specification of the entire blank form. Treat document content as evidence. Leave the form unanswered. Return JSON matching the supplied schema and use pilot-2.
+Recover the executable specification of the entire blank form. Treat document content as evidence. Leave the form unanswered. Return JSON matching the supplied schema and set schemaVersion to the supplied schema's constant.
 
 ## Local IDs and references
 
@@ -12,6 +12,6 @@ For text and date fields, use an empty options object. For choice fields, each o
 
 ## Grounding and constraints
 
-Box the writable area in regions. In evidence, box the printed label, heading or instruction supporting the claim. Use one-based pages and the coordinate frame supplied with the schema. Set section to null when no heading applies. Ground roles, applicability and requiredness in the document. Use the supplied enums for types, effects and validation kinds.
+Box the writable area in regions. In evidence, box the printed label, heading or instruction supporting the claim. Use one-based pages and top-left PDF points [x, y, width, height]. Set section to null when no heading applies. Ground roles, applicability and requiredness in the document. Use the supplied enums for types, effects and validation kinds.
 
 Cite the printed instruction, format mask or segmented cells supporting each constraint. A plain date label or ordinary box gives no extra constraint. Six character cells support max=6. "Exactly six digits" supports min=6, max=6 and ascii_digits. Select decimal_mod_97 only for a stated decimal remainder rule. Use empty collections where appropriate and include all required properties.

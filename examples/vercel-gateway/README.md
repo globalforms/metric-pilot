@@ -1,0 +1,83 @@
+# Track A and Track B starters with Vercel AI Gateway
+
+From the repository root, run `uv sync --locked --extra gateway`. Run the following
+commands from this directory with that Python environment activated. See
+`python gateway.py --help` and `python contract.py --help` for the CLI commands. Run the offline Gateway tests with
+`python -m unittest -v test_gateway`.
+
+## Candidate checks for Track A (pilot-2)
+
+These checks use public guidance and a practice form. They work without Gateway credentials.
+
+1. Export the versioned schema and public prediction instructions with `python contract.py export`.
+   The export includes `schemaVersion` and `promptSha256`. Record both with your run.
+2. Run `python contract.py validate < prediction.json`. This checks the schema
+   and cross-references, including ownership of answer regions.
+3. Compare the output directly to the blank form. Use one field per distinct answer area,
+   copy labels and choice captions in the source language, and box the writable area
+   in top-left PDF points. Use evidence boxes for printed labels and instructions.
+4. To rehearse scoring with a public reference, run
+   `python score.py ../../fixtures/locker/predictions/flash-lite.json ../../fixtures/locker/review.json`.
+   This archived prediction earns 100% geometry and joint-field F1. N/A denotes zero support.
+
+Contract validation verifies structure and internal consistency. Practice scores use
+a labeled fixture, and geometry and field matches on evaluation forms depend on the
+reference and evaluator alignment. The validation command works without a reference.
+
+## Generate a Track A submission
+
+Set `AI_GATEWAY_API_KEY` (or `VERCEL_OIDC_TOKEN`) and a qualified `MODEL_ID` for a
+Gateway model that supports PDF file inputs and the emitted JSON Schema, including
+dynamic keys. The starter uses the OpenAI Responses API via AI Gateway. A cache miss
+can incur provider charges.
+
+```sh
+out=../../output/track-a
+mkdir -p "$out"
+python gateway.py predict "$MODEL_ID" ../../fixtures/locker/locker.pdf "$out/cache" > "$out/locker.json"
+python contract.py validate < "$out/locker.json"
+python score.py "$out/locker.json" ../../fixtures/locker/review.json
+```
+
+The cache key includes the endpoint, model, input, schema and prompt. Use a private
+cache directory. Cached output is revalidated and replay works without credentials.
+The client disables automatic retries. Concurrent first requests may both reach the provider.
+
+## Track B — complete a scenario
+
+Give the participant the scenario text and a FormSpec. In **oracle mode**, supply the reference spec. In **recovered mode**, supply the participant's Track A spec and use its field IDs throughout generation. The expected answers are an evaluator input.
+
+With a Gateway model, try the locker fixture from this directory. The cache includes the spec and scenario in its key. A cache miss can incur a provider charge.
+
+```sh
+f=../../fixtures/locker
+out=../../output/track-b
+mkdir -p "$out"
+python gateway.py complete "$MODEL_ID" "$f/reference.json" "$f/scenarios/collection.txt" "$out/cache" > "$out/oracle.json"
+python score_completion.py "$out/oracle.json" "$f/expected/collection.json" "$f/reference.json"
+
+recovered="$f/predictions/receipt.json"  # or the JSON from your Track A run
+python gateway.py complete "$MODEL_ID" "$recovered" "$f/scenarios/collection.txt" "$out/cache" > "$out/recovered.json"
+python score_completion.py "$out/recovered.json" "$f/expected/collection.json" "$f/reference.json" --recovered "$recovered"
+```
+
+The scorer aligns recovered IDs by their answer regions before comparing values or statuses with the scenario key. To try that alignment offline, substitute `"$f/submissions/collection.json"` for `"$out/recovered.json"` in the last command, using the supplied receipt prediction. Its `slot` matches reference field `locker`, and the saved submission scores 2/2.
+
+### Same omission, two outcomes (offline)
+
+From this directory, score the **same submission** twice. Only the expected scenario answers change.
+
+```sh
+f=../../fixtures/incident
+for case in reviewer-unnamed incident-yes; do
+  cat "$f/scenarios/$case.txt"
+  python score_completion.py "$f/submissions/reviewer-omitted.json" "$f/expected/$case.json" "$f/reference.json"
+done
+```
+
+| Scenario | Reviewer key | Value score | Explicit coverage | Complete |
+| --- | --- | --- | --- | --- |
+| Reviewer unnamed | `{"status":"missing"}` | 5/5 | 4/5 | Pass |
+| Reviewer named Sam | `{"value":"Sam"}` | 4/5 | 4/5 | Fail |
+
+The submission contains four explicit entries both times. The evaluator accepts an omitted applicable field when its expected status is missing. When the scenario supplies Sam, leaving that same box blank loses the point. The scorer reports numerator/denominator pairs, plus counts for omitted and unmatched entries.

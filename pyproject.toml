@@ -11,6 +11,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+gateway = ["openai>=2,<3"]
 notebook = ["jupyterlab>=4,<5", "nbconvert>=7,<8", "matplotlib>=3.8,<4"]
 pdf = ["reportlab>=4,<5"]
 
