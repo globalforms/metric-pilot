@@ -9,3 +9,7 @@ These one-page briefs collect proposals and open questions for coauthor review.
 | Field assignments, anonymous actors, and evidence for printed role names | [Role evaluation](role-evaluation.pdf) | [Source](role-evaluation.md) |
 | [Audit FormSpec and scoring with five real forms (#6)](https://github.com/globalforms/metric-pilot/issues/6) | [PDF](five-end-to-end-examples.pdf) | [Source](five-end-to-end-examples.md) |
 | [Score requiredness and submission completeness (#7)](https://github.com/globalforms/metric-pilot/issues/7) | [PDF](requiredness-and-completeness.pdf) | [Source](requiredness-and-completeness.md) |
+
+## Annotation and prompt proposals
+
+- [Track A annotation and prompt guidance](annotation-and-prompt-guidance.md) covers bilingual labels, repeated roles, and nearby fields.
