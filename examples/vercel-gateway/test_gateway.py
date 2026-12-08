@@ -2,10 +2,14 @@
 
 import base64
 import hashlib
+from importlib.util import find_spec
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+
+if find_spec("openai") is None:
+    raise unittest.SkipTest("Install the gateway extra to run the Gateway transport tests")
 
 import httpx
 from openai import OpenAI
