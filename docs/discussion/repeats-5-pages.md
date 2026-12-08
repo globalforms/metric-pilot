@@ -296,7 +296,7 @@ max: 5 with 3 printed, so copies 4 and 5 are valid but have no box. ordered: tru
 }
 ```
 
-4 rows printed and 'not exceeding four', so max: 4. The sum is over every copy of nominee_share. 
+4 rows printed and 'not exceeding four', so max: 4. The sum is over every copy of nominee_share.
 
 ## 5/5 · Blue Shield application (US, Spanish): dependent children, 8 printed over 2 pages
 
