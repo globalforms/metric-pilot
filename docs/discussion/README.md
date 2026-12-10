@@ -8,6 +8,7 @@ Start with the [Aetna worked review](aetna-proposal-review.md), then read the pr
 | --- | --- |
 | [Five end-to-end examples](five-end-to-end-examples.md) | Which distinctions recur across forms and merit changes to the spec or evaluator? [Audit issue #6](https://github.com/globalforms/metric-pilot/issues/6) |
 | [Field types and document validations](field-types-and-validations.md) | Which answer types belong in FormSpec, and how should Track A and Track B score printed constraints? [Issue #9](https://github.com/globalforms/metric-pilot/issues/9) |
+| [Signature or stamp](signature-or-stamp-5-pages.md) | Which marks may fill an answer box, and how should Track A and Track B score them? |
 | [Requiredness and completeness](requiredness-and-completeness.md) | How should Track B score applicability, omitted answers, and completeness? [Issue #7](https://github.com/globalforms/metric-pilot/issues/7) |
 | [Roles](role-evaluation.md) | How should the evaluator score field ownership and anonymous actors? |
 | [Supporting documents](supporting-documents.md) | What evidence should support an attachment requirement, and how should Track B score it? |
