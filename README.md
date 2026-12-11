@@ -1,4 +1,4 @@
-# GlobalForms metric pilot
+# GlobalForms Toolkit
 
 This repository contains the GlobalForms competition pilot for Track A (form specification recovery) and Track B (scenario-based form completion).
 
@@ -40,12 +40,23 @@ Penalized omission: (4, 5)
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to choose a workflow and run the broader checks.
 
+## Repository layout
+
+- [Pilot notebooks](pilot/notebooks/) introduce the fixture walkthrough and the participant lesson.
+- [Pilot discussion](pilot/discussion/README.md) records observations and proposed changes.
+- [FormSpec and scoring](src/globalforms/) provide the shared Python package.
+- [Gateway starter](examples/vercel-gateway/README.md) provides prediction and local scoring examples.
+- [Fixtures](fixtures/) supply reusable practice and regression inputs.
+- [Annotation app and translation harness](apps/annotation/README.md) describes the planned integration.
+- [Participant starter](starter/README.md) points to the practice workflow and records the release scope.
+- [Experiments](experiments/README.md) describes where to put reproducible experiment material.
+
 ## Explore the pilot
 
 [Open the guiding notebook](pilot/notebooks/GlobalForms-metric-pilot.ipynb) to compare Track A form recovery and Track B scenario completion. Its saved outputs cover all bundled fixtures. Each track shows the figures, scores and error matrix for each fixture that supplies cases.
 
-**Build a Track A submission.** The [provider starter](examples/vercel-gateway/README.md) takes a blank PDF, returns a validated PredictFormSpec and scores it against a fixture. It uses the [shared prediction instructions](src/globalforms/predict_form_spec.pilot-2.md).
-**Complete a Track B scenario.** The [Track B starter](examples/vercel-gateway/README.md#track-b--complete-a-scenario) accepts a reference or recovered spec and includes a scored pair of reviewer omissions.
+- **Build a Track A submission.** The [provider starter](examples/vercel-gateway/README.md) takes a blank PDF, returns a validated PredictFormSpec and scores it against a fixture. It uses the [shared prediction instructions](src/globalforms/predict_form_spec.pilot-2.md).
+- **Complete a Track B scenario.** The [Track B starter](examples/vercel-gateway/README.md#track-b--complete-a-scenario) accepts a reference or recovered spec and includes a scored pair of reviewer omissions.
 
 | Fixture | Source page | Track A | Track B | What to look for |
 |---|---:|---:|---:|---|
@@ -64,23 +75,11 @@ versus recovered-spec completion. An editable geometry experiment uses the same
 scorer as the fixture guide. The saved examples use only bundled synthetic data
 and run offline. Proposed policies are labelled separately.
 
-After installing the notebook extra below, open it with:
+Open it from the repository root:
 
 ```sh
 uv run --locked --extra notebook jupyter lab pilot/notebooks/GlobalForms-teaching.ipynb
 ```
-
-## Repository layout
-
-- [Pilot notebooks](pilot/notebooks/) introduce the fixture walkthrough and the participant lesson.
-- [Pilot discussion](pilot/discussion/README.md) records observations and proposed changes.
-- [FormSpec and scoring](src/globalforms/) provide the shared Python package.
-- [Gateway starter](examples/vercel-gateway/README.md) provides prediction and local scoring examples.
-- [Fixtures](fixtures/) supply reusable practice and regression inputs.
-
-- [Annotation app and translation harness](apps/annotation/README.md) describes the planned integration.
-- [Participant starter](starter/README.md) points to the practice workflow and records the release scope.
-- [Experiments](experiments/README.md) describes where to put reproducible experiment material.
 
 ## Run the notebook
 
