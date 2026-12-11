@@ -40,16 +40,64 @@ Penalized omission: (4, 5)
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to choose a workflow and run the broader checks.
 
-## Repository layout
+## Workflows
 
-- [Pilot notebooks](pilot/notebooks/) introduce the fixture walkthrough and the participant lesson.
-- [Pilot discussion](pilot/discussion/README.md) records observations and proposed changes.
-- [FormSpec and scoring](src/globalforms/) provide the shared Python package.
-- [Gateway starter](examples/vercel-gateway/README.md) provides prediction and local scoring examples.
-- [Fixtures](fixtures/) supply reusable practice and regression inputs.
-- [Annotation app and translation harness](apps/annotation/README.md) describes the planned integration.
-- [Participant starter](starter/README.md) points to the practice workflow and records the release scope.
-- [Experiments](experiments/README.md) describes where to put reproducible experiment material.
+Run commands from the repository root unless a workflow says otherwise. The shared Python package is in [`src/globalforms/`](src/globalforms/).
+
+| Action | Main code or guide | Run |
+| --- | --- | --- |
+| Run the pilot offline | [Incident regression](tests/test_incident.py), [fixture loader](src/globalforms/fixtures.py), [scorers](src/globalforms/metrics/) | `uv run --locked python -m unittest discover -s tests -p test_incident.py -v` |
+| Explore the fixture walkthrough | [Pilot notebook](pilot/notebooks/GlobalForms-metric-pilot.ipynb), [notebook review helpers](src/globalforms/notebook_review.py) | `uv run --locked --extra notebook jupyter lab pilot/notebooks/GlobalForms-metric-pilot.ipynb` |
+| Learn the competition tasks | [Teaching notebook](pilot/notebooks/GlobalForms-teaching.ipynb) | `uv run --locked --extra notebook jupyter lab pilot/notebooks/GlobalForms-teaching.ipynb` |
+| Validate a saved pilot-2 FormSpec | [Shared model](src/globalforms/spec.py), [contract CLI](examples/vercel-gateway/contract.py) | `uv run --locked python examples/vercel-gateway/contract.py validate < prediction.json` |
+| Predict a FormSpec and score Track A | [Gateway CLI](examples/vercel-gateway/gateway.py), [Track A scorer](src/globalforms/metrics/track_a.py) | [Prediction command](#generate-with-gateway) or [offline practice score](#score-bundled-submissions-offline). |
+| Complete a scenario and score Track B | [Gateway CLI](examples/vercel-gateway/gateway.py), [Track B scorer](src/globalforms/metrics/track_b.py) | [Completion command](#generate-with-gateway) or [offline practice score](#score-bundled-submissions-offline). |
+| Annotate and review a form | [Annotation editor source in draft PR #22](https://github.com/globalforms/toolkit/pull/22/files) | [Build and launch the draft editor](#run-the-draft-annotation-editor). |
+| Review proposed translations | [Translation harness design](apps/annotation/translation/README.md) | Planned. |
+| Prepare and evaluate a competition submission | [Participant starter guide](starter/README.md), [validation CLI](examples/vercel-gateway/contract.py), [Track A](examples/vercel-gateway/score.py) and [Track B](examples/vercel-gateway/score_completion.py) scoring CLIs | [Offline practice evaluation](#score-bundled-submissions-offline) is available. Competition packaging is planned. |
+| Run and reproduce an experiment | [Experiment guide](experiments/README.md) | Run the relevant prediction, completion, or scoring command and record the run as described in the guide. Run records are kept manually. |
+| Propose a FormSpec or scoring change | [Change process](CONTRIBUTE.MD#proposing-a-formspec-change), [discussion briefs](pilot/discussion/README.md) | Follow the review process and run `uv run --locked python -m unittest discover -s tests -v` for the pilot regressions. |
+
+### Score bundled submissions offline
+
+```sh
+f=fixtures/locker
+uv run --locked python examples/vercel-gateway/score.py \
+  "$f/predictions/flash-lite.json" "$f/review.json"
+uv run --locked python examples/vercel-gateway/score_completion.py \
+  "$f/submissions/collection.json" "$f/expected/collection.json" \
+  "$f/reference.json" --recovered "$f/predictions/receipt.json"
+```
+
+The saved Track A prediction scores 100% geometry and joint-field F1. The recovered-spec Track B submission scores 2/2.
+
+### Generate with Gateway
+
+Set `MODEL_ID` and either `AI_GATEWAY_API_KEY` or `VERCEL_OIDC_TOKEN`. A cache miss can incur provider charges. See the [Gateway guide](examples/vercel-gateway/README.md) for model compatibility and cache behavior.
+
+```sh
+f=fixtures/locker
+mkdir -p output/gateway
+uv run --locked --extra gateway python examples/vercel-gateway/gateway.py predict \
+  "$MODEL_ID" "$f/locker.pdf" output/gateway/cache > output/gateway/prediction.json
+uv run --locked --extra gateway python examples/vercel-gateway/gateway.py complete \
+  "$MODEL_ID" output/gateway/prediction.json "$f/scenarios/collection.txt" \
+  output/gateway/cache > output/gateway/completion.json
+```
+
+That runs Track B against the recovered FormSpec. Use `"$f/reference.json"` in place of `output/gateway/prediction.json` for oracle mode.
+
+### Run the draft annotation editor
+
+The editor is available on [draft PR #22](https://github.com/globalforms/toolkit/pull/22). From a checkout of that PR with Node.js 22.12+ and uv, run:
+
+```sh
+npm --prefix apps/annotation ci
+npm --prefix apps/annotation run build
+uv run --locked python apps/annotation/serve.py
+```
+
+Open [the incident editor](http://127.0.0.1:8765). On `main`, use the pilot notebook for annotation review.
 
 ## Explore the pilot
 
