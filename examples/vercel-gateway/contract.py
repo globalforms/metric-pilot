@@ -6,7 +6,7 @@ import sys
 import typer
 
 from globalforms import FormSpec, PredictFormSpec, prediction_instructions
-from globalforms.metrics.track_b import valid_entry
+from globalforms.metrics.track_b import COMPLETION_STATUSES, valid_entry
 
 
 app = typer.Typer(help=__doc__, add_completion=False)
@@ -27,13 +27,24 @@ def validate_prediction(value):
     return PredictFormSpec.model_validate(value).model_dump(mode="json", exclude_unset=True)
 
 
+# Explicit code points keep this JSON Schema pattern consistent with Python str.strip().
+NON_WHITESPACE = (
+    r"[^\u0009-\u000d\u001c-\u0020\u0085\u00a0\u1680"
+    r"\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]"
+)
+
+
 def completion_contract(value):
     spec = FormSpec.model_validate(value)
     entry = {"oneOf": [
         {"type": "object", "required": ["value"], "additionalProperties": False,
-         "properties": {"value": {"type": ["string", "number", "boolean"]}}},
+         "properties": {"value": {"anyOf": [
+             {"type": "string", "pattern": NON_WHITESPACE},
+             {"type": "number"},
+             {"type": "boolean"},
+         ]}}},
         {"type": "object", "required": ["status"], "additionalProperties": False,
-         "properties": {"status": {"enum": ["missing", "conflicting", "invalid"]}}},
+         "properties": {"status": {"enum": list(COMPLETION_STATUSES)}}},
     ]}
     schema = {"type": "object", "additionalProperties": False,
               "properties": {key: {"$ref": "#/$defs/entry"} for key in spec.fields},
@@ -75,7 +86,7 @@ def export_completion() -> None:
 def check_completion() -> None:
     """Check a Track B payload with fieldIds and value from stdin."""
     payload = json.load(sys.stdin)
-    print(json.dumps(validate_completion(payload["fieldIds"], payload["value"])))
+    print(json.dumps(validate_completion(payload["fieldIds"], payload["value"]), allow_nan=False))
 
 
 if __name__ == "__main__":

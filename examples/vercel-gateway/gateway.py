@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
+from filelock import FileLock
 import typer
 
 from contract import completion_contract, prediction_contract, validate_completion, validate_prediction
@@ -29,36 +30,48 @@ def generate_cached(*, model, name, contract, content, validate, cache_dir, clie
     key = hashlib.sha256(json.dumps([GATEWAY_URL, request], sort_keys=True).encode()).hexdigest()
     cache_dir.mkdir(parents=True, exist_ok=True, mode=0o700)
     path = cache_dir / f"{key}.json"
-    try:
-        cached = path.read_text(encoding="utf-8")
-    except FileNotFoundError:
-        pass
-    else:
-        return validate(json.loads(cached))
+    # Hold the per-request lock through dispatch and atomic publication.
+    with FileLock(cache_dir / f"{key}.lock"):
+        try:
+            cached = path.read_text(encoding="utf-8")
+        except FileNotFoundError:
+            pass
+        else:
+            return validate(json.loads(cached))
 
-    if client is None:
-        from openai import OpenAI
+        attempt = cache_dir / f"{key}.attempt"
+        if attempt.exists():
+            raise RuntimeError(f"Previous dispatch has no usable result. Inspect {attempt} before retrying.")
 
-        api_key = os.getenv("AI_GATEWAY_API_KEY") or os.getenv("VERCEL_OIDC_TOKEN")
-        if not api_key:
-            raise ValueError("Set AI_GATEWAY_API_KEY or VERCEL_OIDC_TOKEN for live generation")
-        with OpenAI(api_key=api_key, base_url=GATEWAY_URL, max_retries=0) as gateway:
-            response = gateway.responses.create(**request)
-    else:
-        response = client.responses.create(**request)
+        if client is None:
+            from openai import OpenAI
 
+            api_key = os.getenv("AI_GATEWAY_API_KEY") or os.getenv("VERCEL_OIDC_TOKEN")
+            if not api_key:
+                raise ValueError("Set AI_GATEWAY_API_KEY or VERCEL_OIDC_TOKEN for live generation")
+            with OpenAI(api_key=api_key, base_url=GATEWAY_URL, max_retries=0) as gateway:
+                result = dispatch(gateway, request, validate, attempt)
+        else:
+            result = dispatch(client, request, validate, attempt)
+
+        handle = NamedTemporaryFile(mode="w", encoding="utf-8", dir=cache_dir, delete=False)
+        temp = Path(handle.name)
+        try:
+            with handle:
+                json.dump(result, handle, allow_nan=False)
+            temp.replace(path)
+        finally:
+            temp.unlink(missing_ok=True)
+        attempt.unlink()
+        return result
+
+
+def dispatch(client, request, validate, attempt):
+    attempt.touch(mode=0o600, exist_ok=False)
+    response = client.responses.create(**request)
     if response.status != "completed" or not response.output_text:
         raise ValueError(f"Gateway returned no complete JSON output ({response.status})")
-    result = validate(json.loads(response.output_text))
-    handle = NamedTemporaryFile(mode="w", encoding="utf-8", dir=cache_dir, delete=False)
-    temp = Path(handle.name)
-    try:
-        with handle:
-            json.dump(result, handle)
-        temp.replace(path)
-    finally:
-        temp.unlink(missing_ok=True)
-    return result
+    return validate(json.loads(response.output_text))
 
 
 def predict_form_spec(model, pdf, cache_dir, *, client=None):

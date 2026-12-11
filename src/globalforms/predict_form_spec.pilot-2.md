@@ -6,7 +6,7 @@ Choose unique keys within each of fields, sections, regions and evidence. Short 
 
 ## Printed wording and choices
 
-Copy field labels and section titles in the source language. Preserve spelling, accents, punctuation and inline qualifiers such as "(select one)" or a printed date mask. Join wrapped lines with a space. Keep separately printed item numbers and section headings out of the field label. This last convention is a proposed pilot annotation policy and should also be applied when preparing references.
+Copy field labels and section titles in the source language. Preserve spelling, accents, punctuation and inline qualifiers such as "(select one)" or a printed date mask. Join wrapped lines with a space. Treat a section heading as section context. Keep an item number when it is part of the printed field caption.
 
 For text and date fields, use an empty options object. For choice fields, each options key is the printed option caption and its value is the owned region ID. For example, with printed options No and Sí, use {"No":"r1","Sí":"r2"}. A rule triggered by the second option uses "option":"Sí" and the controller field's local ID. A completion selecting it uses the same "Sí". Preserve case and accents across all three uses. A repeated caption within one choice group cannot be represented unambiguously by this version.
 

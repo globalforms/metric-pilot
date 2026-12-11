@@ -1,11 +1,15 @@
 """Offline checks for the Python starter, using the SDK's HTTP transport."""
 
 import base64
+from concurrent.futures import ThreadPoolExecutor, TimeoutError
 import hashlib
 from importlib.util import find_spec
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from threading import Event
+import re
+from types import SimpleNamespace
 import unittest
 
 if find_spec("openai") is None:
@@ -15,7 +19,7 @@ import httpx
 from openai import OpenAI
 from pydantic import ValidationError
 
-from contract import prediction_contract
+from contract import completion_contract, prediction_contract, validate_completion
 from gateway import GATEWAY_URL, predict_completion, predict_form_spec
 
 FIXTURE = Path(__file__).resolve().parents[2] / "fixtures" / "locker"
@@ -70,7 +74,78 @@ class GatewayTests(unittest.TestCase):
             next(iter(prediction["fields"].values()))["regions"] = ["absent"]
             with self.assertRaisesRegex(ValidationError, "Unknown or multiply owned region"):
                 predict_form_spec(MODEL, pdf, cache / "invalid", client=client)
-            self.assertEqual(list((cache / "invalid").iterdir()), [])
+            self.assertEqual(list((cache / "invalid").glob("*.json")), [])
+            with self.assertRaisesRegex(RuntimeError, "Previous dispatch"):
+                predict_form_spec(MODEL, pdf, cache / "invalid", client=client)
+            self.assertEqual(len(calls), 2)
+
+    def test_completion_value_contract_matches_local_validation(self):
+        spec = read_json("reference.json")
+        schema = completion_contract(spec)["schema"]
+        string_schema = schema["$defs"]["entry"]["oneOf"][0]["properties"]["value"]["anyOf"][0]
+        pattern = re.compile(string_schema["pattern"])
+        for value in ("", " ", "\t\r\n", "\x1c", "\u0085", "\u2003", "\ufeff", " A "):
+            with self.subTest(value=value):
+                valid = bool(value.strip())
+                self.assertEqual(bool(pattern.search(value)), valid)
+                entry = {"locker": {"value": value}}
+                if valid:
+                    self.assertEqual(validate_completion(spec["fields"], entry), entry)
+                else:
+                    with self.assertRaises(ValueError):
+                        validate_completion(spec["fields"], entry)
+        for value in (float("nan"), float("inf"), float("-inf")):
+            with self.assertRaises(ValueError):
+                validate_completion(spec["fields"], {"locker": {"value": value}})
+        for value in (False, 0, 0.25):
+            entry = {"locker": {"value": value}}
+            self.assertEqual(validate_completion(spec["fields"], entry), entry)
+
+    def test_concurrent_misses_dispatch_once_for_each_track(self):
+        pdf = (FIXTURE / "locker.pdf").read_bytes()
+        spec = read_json("reference.json")
+        scenario = (FIXTURE / "scenarios/collection.txt").read_text(encoding="utf-8")
+        cases = [
+            (predict_form_spec, (MODEL, pdf), spec),
+            (predict_completion, (MODEL, spec, scenario), {"locker": {"value": "B-14"}}),
+        ]
+        for predict, args, expected in cases:
+            with self.subTest(track=predict.__name__):
+                entered = Event()
+                release = Event()
+                second_started = Event()
+                calls = []
+
+                def create_response(**request):
+                    calls.append(request)
+                    if len(calls) == 1:
+                        entered.set()
+                        self.assertTrue(release.wait(10))
+                    return SimpleNamespace(status="completed", output_text=json.dumps(expected))
+
+                client = SimpleNamespace(responses=SimpleNamespace(create=create_response))
+                with TemporaryDirectory() as temp:
+                    cache = Path(temp)
+
+                    def second_call():
+                        second_started.set()
+                        return predict(*args, cache, client=client)
+
+                    with ThreadPoolExecutor(max_workers=2) as pool:
+                        first = pool.submit(predict, *args, cache, client=client)
+                        try:
+                            if not entered.wait(10):
+                                first.result(timeout=1)
+                                self.fail('First request did not reach the mocked transport')
+                            second = pool.submit(second_call)
+                            self.assertTrue(second_started.wait(5))
+                            with self.assertRaises(TimeoutError):
+                                second.result(timeout=0.25)
+                        finally:
+                            release.set()
+                        self.assertEqual(first.result(timeout=5), expected)
+                        self.assertEqual(second.result(timeout=5), expected)
+                    self.assertEqual(len(calls), 1)
 
     def test_track_b_uses_spec_ids_and_scenario(self):
         oracle = read_json("reference.json")

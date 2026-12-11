@@ -41,7 +41,9 @@ python score.py "$out/locker.json" ../../fixtures/locker/review.json
 
 The cache key includes the endpoint, model, input, schema and prompt. Use a private
 cache directory. Cached output is revalidated and replay works without credentials.
-The client disables automatic retries. Concurrent first requests may both reach the provider.
+Identical requests sharing a cache directory are serialized across processes. The client disables automatic retries. A failed or interrupted dispatch leaves a request-specific `.attempt` marker. Inspect the error and confirm whether another request is appropriate before deleting that marker and retrying. A successful cached result can be replayed even if the process stopped before removing its marker.
+
+The Gateway starter uses the shared `pilot-2` FormSpec and PDF-point boxes. The separate native Gemini prototype normalizes its provider's boxes before producing FormSpec and has a provider-specific cache. Both use a per-request lock and an explicit dispatch marker; their cache records are transport-specific.
 
 ## Track B — complete a scenario
 
@@ -61,7 +63,7 @@ python gateway.py complete "$MODEL_ID" "$recovered" "$f/scenarios/collection.txt
 python score_completion.py "$out/recovered.json" "$f/expected/collection.json" "$f/reference.json" --recovered "$recovered"
 ```
 
-The scorer aligns recovered IDs by their answer regions before comparing values or statuses with the scenario key. To try that alignment offline, substitute `"$f/submissions/collection.json"` for `"$out/recovered.json"` in the last command, using the supplied receipt prediction. Its `slot` matches reference field `locker`, and the saved submission scores 2/2.
+Track B contract validation checks field IDs, entry shape, nonblank strings, and finite numbers. The scorer evaluates the submission against scenario expectations. It aligns recovered IDs by their answer regions before comparing values or statuses with the scenario key. To try that alignment offline, substitute `"$f/submissions/collection.json"` for `"$out/recovered.json"` in the last command, using the supplied receipt prediction. Its `slot` matches reference field `locker`, and the saved submission scores 2/2.
 
 ### Same omission, two outcomes (offline)
 
