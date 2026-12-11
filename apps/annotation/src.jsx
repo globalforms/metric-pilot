@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { EditableBox } from '@form2agent/box-editor';
+import { EditableBox } from './EditableBox';
 import './style.css';
 
 async function readResponse(response) {

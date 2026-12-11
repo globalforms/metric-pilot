@@ -1,6 +1,6 @@
 # Incident annotation app
 
-The local editor opens the synthetic incident fixture and exports FormSpec candidates. It uses the full-page PNG and PDF-point page size from the [review manifest](../../fixtures/incident/review.json). The box editor is loaded at build time from an accessible Form2Agent checkout at `c44edb8` or a compatible revision. The local bundle contains that component. Keep the bundle local.
+The local editor opens the synthetic incident fixture and exports FormSpec candidates. It uses the full-page PNG and PDF-point page size from the [review manifest](../../fixtures/incident/review.json). The box editor is a local copy of the Form2Agent component, adapted to take page dimensions directly. Building and running the app requires only this repository.
 
 ## Run locally
 
@@ -8,7 +8,7 @@ From the repository root with Node.js 22.12+ and uv installed:
 
 ```sh
 npm --prefix apps/annotation ci
-FORM2AGENT_CHECKOUT=/absolute/path/to/form2agent npm --prefix apps/annotation run build
+npm --prefix apps/annotation run build
 uv run --locked python apps/annotation/serve.py
 ```
 
