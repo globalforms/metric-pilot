@@ -8,9 +8,9 @@ Use the [FormSpec change process](../../CONTRIBUTE.MD#proposing-a-formspec-chang
 
 | Read | Decision for review |
 | --- | --- |
-| [Five end-to-end examples](five-end-to-end-examples.md) | Which distinctions recur across forms and merit changes to the spec or evaluator? [Audit issue #6](https://github.com/globalforms/metric-pilot/issues/6) |
-| [Field types and document validations](field-types-and-validations.md) | Which answer types belong in FormSpec, and how should Track A and Track B score printed constraints? [Issue #9](https://github.com/globalforms/metric-pilot/issues/9) |
-| [Requiredness and completeness](requiredness-and-completeness.md) | How should Track B score applicability, omitted answers, and completeness? [Issue #7](https://github.com/globalforms/metric-pilot/issues/7) |
+| [Five end-to-end examples](five-end-to-end-examples.md) | Which distinctions recur across forms and merit changes to the spec or evaluator? [Audit issue #6](https://github.com/globalforms/toolkit/issues/6) |
+| [Field types and document validations](field-types-and-validations.md) | Which answer types belong in FormSpec, and how should Track A and Track B score printed constraints? [Issue #9](https://github.com/globalforms/toolkit/issues/9) |
+| [Requiredness and completeness](requiredness-and-completeness.md) | How should Track B score applicability, omitted answers, and completeness? [Issue #7](https://github.com/globalforms/toolkit/issues/7) |
 | [Roles](role-evaluation.md) | How should the evaluator score field ownership and anonymous actors? |
 | [Supporting documents](supporting-documents.md) | What evidence should support an attachment requirement, and how should Track B score it? |
 | [Validation strategy](validation-strategy.md) | Which document-specific validations should be recovered and applied during completion? |
@@ -32,4 +32,4 @@ Use the [FormSpec change process](../../CONTRIBUTE.MD#proposing-a-formspec-chang
 | [Text renderings](text-renderings-5-pages.md) | Which valid renderings of the same text should receive credit? |
 | [Units](units-5-pages.md) | How should the spec and evaluator handle printed units and equivalent quantities? |
 
-Earlier review threads remain available for [Jishu's examples](https://github.com/globalforms/metric-pilot/pull/10), [the Aetna review](https://github.com/globalforms/metric-pilot/pull/12), [shifted-box matching](https://github.com/globalforms/metric-pilot/pull/14), and [annotation guidance](https://github.com/globalforms/metric-pilot/pull/15). The [Python Gateway, contract and scoring starter](https://github.com/globalforms/metric-pilot/pull/13) has its own implementation review.
+Earlier review threads remain available for [Jishu's examples](https://github.com/globalforms/toolkit/pull/10), [the Aetna review](https://github.com/globalforms/toolkit/pull/12), [shifted-box matching](https://github.com/globalforms/toolkit/pull/14), and [annotation guidance](https://github.com/globalforms/toolkit/pull/15). The [Python Gateway, contract and scoring starter](https://github.com/globalforms/toolkit/pull/13) has its own implementation review.

@@ -1,6 +1,6 @@
 # Track A annotation and prompt guidance
 
-Proposed conventions for annotators, reviewers, and model prompts in the [five-form audit](https://github.com/globalforms/metric-pilot/issues/6). The examples are fictional. The [FormSpec schema](../../src/globalforms/spec.py) defines the wire format.
+Proposed conventions for annotators, reviewers, and model prompts in the [five-form audit](https://github.com/globalforms/toolkit/issues/6). The examples are fictional. The [FormSpec schema](../../src/globalforms/spec.py) defines the wire format.
 
 ## Annotate the prompt and answer area
 

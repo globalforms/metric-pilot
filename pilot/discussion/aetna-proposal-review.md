@@ -20,4 +20,4 @@ One fictional claim, 93 draft field annotations and seven hand-authored scoring 
 2. **Same / different address.** Change only the patient’s address relative to the employee’s. For each case, score a blank, a copied employee address and the supplied patient address.
 3. **Original / reversed service rows.** Keep every cell attached to its service and swap the two rows. Decide whether both drafts earn equal credit and how unused slots affect the denominator.
 
-[Draft annotation and probe results](../../fixtures/annotations/aetna/README.md) · [Jishu’s ten submitted briefs](https://github.com/globalforms/metric-pilot/commit/8b0fd6a99e2629485fa7b953f489448ec9b44c8a)
+[Draft annotation and probe results](../../fixtures/annotations/aetna/README.md) · [Jishu’s ten submitted briefs](https://github.com/globalforms/toolkit/commit/8b0fd6a99e2629485fa7b953f489448ec9b44c8a)

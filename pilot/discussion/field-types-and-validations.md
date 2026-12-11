@@ -41,4 +41,4 @@ One applicable field, no extras. Assume the ID is required for submission. Answe
 
 In the last row the evaluator expects `{"status":"missing"}`. Omitting the key faithfully reflects the scenario. The same blank loses credit when the scenario supplies an ID.
 
-**Decision for coauthors.** Adopt the standard base types, retain evidence-linked validation claims, and report faithful completion alongside submission readiness. See [the completeness proposal](https://github.com/globalforms/metric-pilot/issues/7).
+**Decision for coauthors.** Adopt the standard base types, retain evidence-linked validation claims, and report faithful completion alongside submission readiness. See [the completeness proposal](https://github.com/globalforms/toolkit/issues/7).

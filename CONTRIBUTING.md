@@ -1,6 +1,6 @@
 # Contributing to GlobalForms
 
-Clone `https://github.com/globalforms/metric-pilot.git` and follow the [fixture quickstart](README.md#quickstart) from the repository root. Start a branch from current `main` for your change. If you have this repository as a Form2Agent submodule, check its branch and local status first. A parent checkout may pin an older revision.
+Clone `https://github.com/globalforms/toolkit.git` and follow the [fixture quickstart](README.md#quickstart) from the repository root. Start a branch from current `main` for your change. If you have this repository as a Form2Agent submodule, check its branch and local status first. A parent checkout may pin an older revision.
 
 ## Choose a workflow
 

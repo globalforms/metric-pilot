@@ -1,6 +1,6 @@
 # Signature and stamp requirements
 
-This synthetic observation applies the [FormSpec change process](../../CONTRIBUTE.MD#proposing-a-formspec-change). It adapts Yiming’s design question in [PR #18](https://github.com/globalforms/metric-pilot/pull/18). It proposes no schema or scoring change for this PR.
+This synthetic observation applies the [FormSpec change process](../../CONTRIBUTE.MD#proposing-a-formspec-change). It adapts Yiming’s design question in [PR #18](https://github.com/globalforms/toolkit/pull/18). It proposes no schema or scoring change for this PR.
 
 ## Observation
 
