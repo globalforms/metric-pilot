@@ -1,6 +1,6 @@
 # GlobalForms metric pilot
 
-[Open the guiding notebook](GlobalForms-metric-pilot.ipynb) to compare Track A form recovery and Track B scenario completion. Its saved outputs cover all bundled fixtures. Each track shows the figures, scores and error matrix for each fixture that supplies cases.
+[Open the guiding notebook](pilot/notebooks/GlobalForms-metric-pilot.ipynb) to compare Track A form recovery and Track B scenario completion. Its saved outputs cover all bundled fixtures. Each track shows the figures, scores and error matrix for each fixture that supplies cases.
 
 **Build a Track A submission.** The [provider starter](examples/vercel-gateway/README.md) takes a blank PDF, returns a validated PredictFormSpec and scores it against a fixture. It uses the [shared prediction instructions](src/globalforms/predict_form_spec.pilot-2.md).
 **Complete a Track B scenario.** The [Track B starter](examples/vercel-gateway/README.md#track-b--complete-a-scenario) accepts a reference or recovered spec and includes a scored pair of reviewer omissions.
@@ -13,7 +13,7 @@
 
 ## Learn the spec and metrics
 
-The [participant teaching notebook](GlobalForms-teaching.ipynb) is a 30–45 minute
+The [participant teaching notebook](pilot/notebooks/GlobalForms-teaching.ipynb) is a 30–45 minute
 walkthrough for implementing a submission. It starts with the producer schema and
 completion-entry contracts, then asks readers to predict scores before revealing
 the counts and explanations. Lessons cover source evidence, option ownership,
@@ -25,8 +25,16 @@ and run offline. Proposed policies are labelled separately.
 After installing the notebook extra below, open it with:
 
 ```sh
-uv run --locked --extra notebook jupyter lab GlobalForms-teaching.ipynb
+uv run --locked --extra notebook jupyter lab pilot/notebooks/GlobalForms-teaching.ipynb
 ```
+
+## Repository layout
+
+- [Pilot notebooks](pilot/notebooks/) introduce the fixture walkthrough and the participant lesson.
+- [Pilot discussion](pilot/discussion/README.md) records observations and proposed changes.
+- [FormSpec and scoring](src/globalforms/) provide the shared Python package.
+- [Gateway starter](examples/vercel-gateway/README.md) provides prediction and local scoring examples.
+- [Fixtures](fixtures/) supply reusable practice and regression inputs.
 
 ## Run the notebook
 
@@ -34,7 +42,7 @@ From the repository root, use Python 3.10 or later and uv. PDF-backed manifests 
 
 ```sh
 uv sync --locked --extra notebook
-uv run --locked --extra notebook jupyter lab GlobalForms-metric-pilot.ipynb
+uv run --locked --extra notebook jupyter lab pilot/notebooks/GlobalForms-metric-pilot.ipynb
 ```
 
 To focus on one fixture, set `FIXTURE = "locker"` in the first code cell and run all cells. It also accepts a path to any review manifest. The default `"all"` discovers `fixtures/*/review.json` in folder-name order. Adding a bundle there makes it available to the same cells. The locker review reads the [cached prediction](fixtures/locker/predictions/flash-lite.json) and scores it locally.
@@ -42,14 +50,14 @@ To focus on one fixture, set `FIXTURE = "locker"` in the first code cell and run
 You can also select a fixture when launching Jupyter:
 
 ```sh
-GLOBALFORMS_FIXTURE=fixtures/locker/review.json uv run --locked --extra notebook jupyter lab GlobalForms-metric-pilot.ipynb
+GLOBALFORMS_FIXTURE=fixtures/locker/review.json uv run --locked --extra notebook jupyter lab pilot/notebooks/GlobalForms-metric-pilot.ipynb
 ```
 
 To refresh the saved walkthrough for GitHub, keep the first cell’s environment-based selector and run:
 
 ```sh
 GLOBALFORMS_FIXTURE=all uv run --locked --extra notebook jupyter nbconvert \
-  --to notebook --execute --inplace --ExecutePreprocessor.record_timing=False GlobalForms-metric-pilot.ipynb
+  --to notebook --execute --inplace --ExecutePreprocessor.record_timing=False pilot/notebooks/GlobalForms-metric-pilot.ipynb
 ```
 
 [Open the Aetna fixture](fixtures/annotations/aetna/README.md) for the annotated preview, fictional claim, expected answers, probe scores and notebook instructions.

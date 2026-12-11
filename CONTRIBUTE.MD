@@ -26,4 +26,4 @@ For a scoring change, specify which track is affected, what is matched or graded
 
 Link the observation, evidence review, compatibility assessment and fixture results in the issue. Ask the relevant annotation, FormSpec and scorer maintainers to review the portions their work owns. Record the decision as guidance, accepted change, experimental, deferred for evidence, or declined. For an accepted change, link the implementation and versioned regression work. The issue should show who reviewed the evidence and which questions remain open.
 
-See the [discussion index](docs/discussion/README.md) and [signature-and-stamp observation](docs/discussion/signature-or-stamp-observation.md).
+See the [discussion index](pilot/discussion/README.md) and [signature-and-stamp observation](pilot/discussion/signature-or-stamp-observation.md).
