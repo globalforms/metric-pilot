@@ -234,9 +234,3 @@ uv run --locked python -m unittest discover -s tests -v
 ```
 
 The [incident baseline](fixtures/incident/regressions/published-scores.json) records counts from the published notebook at `2541662`. Tests also cover the five historical stages, Appendix A, paired completion, requiredness and legacy inline manifests. The [published incident walkthrough](https://github.com/globalforms/toolkit/blob/25416629a9bf765127320a988a39a27f91605ce0/GlobalForms-metric-pilot.ipynb) retains the original staged demonstrations. The independent locker receipt uses different fields, page dimensions and a recovered ID. Its expected section counts are one TP and one FN. Its two completion cases score 2/2 and 1/2.
-
-To regenerate the five historical blank incident PDFs and JSON files:
-
-```sh
-uv run --locked --extra pdf python scripts/export_incident_stages.py
-```
