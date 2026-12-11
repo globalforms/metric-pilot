@@ -1,0 +1,35 @@
+# FormSpec and evaluation proposals
+
+Start with the [Aetna worked review](aetna-proposal-review.md), then read the proposals relevant to the decisions below. Use the existing [annotated Aetna fixture](../../fixtures/annotations/aetna/README.md) to check which claims the example supports. The briefs describe proposed changes and open decisions. Track A recovers a FormSpec from a blank form. Track B completes a scenario using a FormSpec.
+
+Use the [FormSpec change process](../../CONTRIBUTE.MD#proposing-a-formspec-change) to turn observations into reviewed proposals.
+
+## FormSpec and scoring decisions
+
+| Read | Decision for review |
+| --- | --- |
+| [Five end-to-end examples](five-end-to-end-examples.md) | Which distinctions recur across forms and merit changes to the spec or evaluator? [Audit issue #6](https://github.com/globalforms/metric-pilot/issues/6) |
+| [Field types and document validations](field-types-and-validations.md) | Which answer types belong in FormSpec, and how should Track A and Track B score printed constraints? [Issue #9](https://github.com/globalforms/metric-pilot/issues/9) |
+| [Requiredness and completeness](requiredness-and-completeness.md) | How should Track B score applicability, omitted answers, and completeness? [Issue #7](https://github.com/globalforms/metric-pilot/issues/7) |
+| [Roles](role-evaluation.md) | How should the evaluator score field ownership and anonymous actors? |
+| [Supporting documents](supporting-documents.md) | What evidence should support an attachment requirement, and how should Track B score it? |
+| [Validation strategy](validation-strategy.md) | Which document-specific validations should be recovered and applied during completion? |
+| [Shifted answer-box matching](track-a-shifted-box-matching.md) | When should Track A allow a second alignment pass for shifted boxes? |
+| [Annotation and prompt guidance](annotation-and-prompt-guidance.md) | Which conventions should annotators and participants share for grouping, labels, and evidence? |
+| [Signature and stamp requirements](signature-or-stamp-observation.md) | Does the pilot need to distinguish permitted marks, scenario evidence, and submission readiness? |
+
+## Synthetic worked examples adapted from Jishu Sengupta
+
+| Read | Decision for review |
+| --- | --- |
+| [Attachments](attachments-5-pages.md) | How should attachment requests and supplied evidence be represented and scored? |
+| [Labels](labels-5-pages.md) | When should differences in label text affect a match? |
+| [Narratives](narratives-5-pages.md) | How should Track B score narrative answers that express the same facts? |
+| [Numbers](numbers-5-pages.md) | When should differently formatted numeric answers count as equivalent? |
+| [Repeating blocks](repeats-5-pages.md) | How should repeated instances be identified and aligned? |
+| [Rules](rules-5-pages.md) | How should conditional applicability be represented and evaluated? |
+| [Section titles](section-titles-5-pages.md) | How should section context establish ownership and distinguish similar fields? |
+| [Text renderings](text-renderings-5-pages.md) | Which valid renderings of the same text should receive credit? |
+| [Units](units-5-pages.md) | How should the spec and evaluator handle printed units and equivalent quantities? |
+
+Earlier review threads remain available for [Jishu's examples](https://github.com/globalforms/metric-pilot/pull/10), [the Aetna review](https://github.com/globalforms/metric-pilot/pull/12), [shifted-box matching](https://github.com/globalforms/metric-pilot/pull/14), and [annotation guidance](https://github.com/globalforms/metric-pilot/pull/15). The [Python Gateway, contract and scoring starter](https://github.com/globalforms/metric-pilot/pull/13) has its own implementation review.

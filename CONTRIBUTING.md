@@ -6,13 +6,15 @@ Clone `https://github.com/globalforms/metric-pilot.git` and follow the [fixture 
 
 | Work | Start here |
 | --- | --- |
-| FormSpec and Track A | Read [the typed model](src/globalforms/spec.py), compare an incident prediction with its reference in the [notebook](GlobalForms-metric-pilot.ipynb), and check the matching and component counts in [the scorer](src/globalforms/metrics/track_a.py). |
+| FormSpec and Track A | Read [the typed model](src/globalforms/spec.py), compare an incident prediction with its reference in the [notebook](pilot/notebooks/GlobalForms-metric-pilot.ipynb), and check the matching and component counts in [the scorer](src/globalforms/metrics/track_a.py). |
 | Track B and submission semantics | Read the [incident review manifest](fixtures/incident/review.json) alongside its scenarios, expectations, and submissions. Check both oracle and recovered-spec cases before changing grading behavior. |
-| Annotation and translation | Use the [notebook review workflow](README.md#run-the-notebook) and [fixture manifest guide](README.md#1-supply-a-bundle). The standalone annotation UI and translation harness are planned integration work. |
-| Prediction and participant starters | Use a bundled prediction to test the FormSpec boundary locally. Follow [PR #13](https://github.com/globalforms/metric-pilot/pull/13) for the provider and starter proposals and [PR #5](https://github.com/globalforms/metric-pilot/pull/5) for the teaching notebook. |
-| Metric and annotation proposals | Start with the [discussion index](docs/discussion/README.md). Link the relevant issue or draft PR and show the proposed behavior on a small fixture. |
+| Annotation and translation | Use the [notebook review workflow](README.md#run-the-notebook) and [fixture manifest guide](README.md#1-supply-a-bundle). See the [annotation integration guide](apps/annotation/README.md) for the UI and translation harness. |
+| Prediction and participant starters | Use a bundled prediction to test the FormSpec boundary locally. Use the [starter guide](starter/README.md) and [teaching notebook](pilot/notebooks/GlobalForms-teaching.ipynb). |
+| Metric and annotation proposals | Start with the [discussion index](pilot/discussion/README.md). Link the relevant issue or draft PR and show the proposed behavior on a small fixture. |
 
-For the status of local prototypes and the open draft PRs, see the [migration inventory](docs/migration-inventory.md).
+For the status of local prototypes and resolved PRs, see the [migration inventory](pilot/migration-inventory.md).
+
+Use [CONTRIBUTE.MD](CONTRIBUTE.MD) to propose a change to FormSpec, annotation guidance, or scoring.
 
 ## Check a change
 

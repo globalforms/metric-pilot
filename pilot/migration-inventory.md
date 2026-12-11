@@ -19,4 +19,13 @@ Reviewed 11 December 2026 against `globalforms/metric-pilot` main at `41e98c2`. 
 
 ## Repository rename
 
-Defer file moves and the rename to `globalforms/toolkit` until PRs #5, #13, #17, and #18 are resolved. Treat the rename as a separate cutover. Update the Form2Agent submodule URL, clone instructions, website links, and any package or automation references. Verify a fresh clone and submodule initialization against the new URL.
+The agreed repository name is `globalforms/toolkit`. Treat the rename as a separate cutover. Update the Form2Agent submodule URL, clone instructions, website links, and any package or automation references. Verify a fresh clone and submodule initialization against the new URL.
+
+## Resolution and current layout
+
+- PR #17 merged as discussion material; #18 closed as superseded by its synthetic signature-and-stamp observation.
+- PR #13 merged as the Gateway example. The native Gemini adapter is tracked separately in [Form2Agent #338](https://github.com/Jordy-VL/form2agent/issues/338).
+- PR #5 merged as the teaching notebook.
+- PR #21 moved both notebooks and the discussion into [pilot/](./). The shared package, fixture identifiers, imports, and scorer entry points are unchanged.
+
+The [annotation and translation area](../apps/annotation/README.md), [starter entry point](../starter/README.md), and [experiment guide](../experiments/README.md) distinguish current material from later implementation. The rename and dependent clone and submodule updates are tracked in [Form2Agent #339](https://github.com/Jordy-VL/form2agent/issues/339).
