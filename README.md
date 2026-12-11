@@ -1,5 +1,47 @@
 # GlobalForms metric pilot
 
+This repository contains the GlobalForms competition pilot for Track A (form specification recovery) and Track B (scenario-based form completion).
+
+## Quickstart
+
+Install Git and uv. Within a clone of this repository, run the following from the root using Python 3.10 or later. The initial dependency install may need network access. The fixture itself runs locally with no API keys, notebook extras, or Poppler.
+
+```sh
+uv sync --locked
+uv run --locked python -m unittest discover -s tests -p test_incident.py -v
+```
+
+To see individual scores, run this block in a POSIX shell such as Bash or WSL.
+
+```sh
+uv run --locked python - <<'PY'
+from globalforms.fixtures import load_review
+from globalforms.metrics import track_a, track_b
+
+review = load_review("fixtures/incident/review.json")
+reference = review.reference.model_dump(exclude_unset=True)
+candidate = review.track_a[0].spec.model_dump(exclude_unset=True)
+counts, _ = track_a(candidate, reference, default_role=review.default_role)
+print("Track A geometry:", counts["geometry"])
+
+for case in review.track_b[:2]:
+    grade = track_b(case.submitted, case.expected, reference)
+    print(case.title + ":", grade["value"])
+PY
+```
+
+The loader validates the bundled FormSpecs before scoring. The geometry tuple gives true positives, false positives, and false negatives. The two completion cases use the same submitted entries and differ in whether the scenario names a reviewer.
+
+```text
+Track A geometry: (5, 1, 1)
+Accepted omission: (5, 5)
+Penalized omission: (4, 5)
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to choose a workflow and run the broader checks.
+
+## Explore the pilot
+
 [Open the guiding notebook](pilot/notebooks/GlobalForms-metric-pilot.ipynb) to compare Track A form recovery and Track B scenario completion. Its saved outputs cover all bundled fixtures. Each track shows the figures, scores and error matrix for each fixture that supplies cases.
 
 **Build a Track A submission.** The [provider starter](examples/vercel-gateway/README.md) takes a blank PDF, returns a validated PredictFormSpec and scores it against a fixture. It uses the [shared prediction instructions](src/globalforms/predict_form_spec.pilot-2.md).
@@ -35,6 +77,10 @@ uv run --locked --extra notebook jupyter lab pilot/notebooks/GlobalForms-teachin
 - [FormSpec and scoring](src/globalforms/) provide the shared Python package.
 - [Gateway starter](examples/vercel-gateway/README.md) provides prediction and local scoring examples.
 - [Fixtures](fixtures/) supply reusable practice and regression inputs.
+
+- [Annotation app and translation harness](apps/annotation/README.md) describes the planned integration.
+- [Participant starter](starter/README.md) points to the practice workflow and records the release scope.
+- [Experiments](experiments/README.md) describes where to put reproducible experiment material.
 
 ## Run the notebook
 
@@ -117,7 +163,7 @@ Give each document its own folder and `review.json`. File references resolve fro
 
 For a form with a single completion role, declare it once in the review manifest, for example `"default_role": "Custodian"` on the locker receipt. Track A resolves each aligned field’s role on both sides by checking the field first, then its enclosing sections from nearest to farthest, then the configured default. An explicit conflicting assignment still counts as an error. In the incident fixture, business-office fields inherit their section role and the other fields can fall back to Applicant.
 
-The default is evaluator input. The CLI accepts it with `--default-role` when using `--reference`. An omitted argument leaves the scorer without a fallback. The role overlay adds `(default)` when a field uses it. The saved FormSpecs preserve the original declarations.
+The default is evaluator input. The Python scorer accepts it through the optional `default_role` argument. The role overlay adds `(default)` when a field uses it. The saved FormSpecs preserve the original declarations.
 
 ### 2. Import the scorers
 
