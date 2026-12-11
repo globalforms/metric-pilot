@@ -12,6 +12,8 @@ class Model(BaseModel):
 
 
 class Anchor(Model):
+    """One-based page and [x, y, width, height] in PDF points from its top-left corner."""
+
     page: PositiveInt
     bbox: Annotated[list[FiniteFloat], Field(min_length=4, max_length=4)]
 
@@ -135,7 +137,11 @@ class FormSpec(Model):
         return self
 
 
-class PredictionFormSpec(FormSpec):
+class PredictFormSpec(FormSpec):
     """Current output contract supplied to producers. FormSpec also reads archived versions."""
     schemaVersion: Literal["pilot-2"]
     validations: list[Constraint]
+
+
+# Preserve the original public import for existing producers.
+PredictionFormSpec = PredictFormSpec

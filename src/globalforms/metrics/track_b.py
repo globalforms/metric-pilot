@@ -1,18 +1,27 @@
 """Pilot scenario completion metrics."""
 
 from datetime import date
+from math import isfinite
 
 from .alignment import align, normalize
+
+
+COMPLETION_STATUSES = ("missing", "conflicting", "invalid")
 
 
 def valid_entry(entry):
     if not isinstance(entry, dict) or len(entry) != 1:
         return False
     if "status" in entry:
-        return entry["status"] in ("missing", "conflicting", "invalid")
-    return "value" in entry and type(entry["value"]) in (str, int, float, bool) and (
-        not isinstance(entry["value"], str) or bool(entry["value"].strip())
-    )
+        return entry["status"] in COMPLETION_STATUSES
+    if "value" not in entry:
+        return False
+    value = entry["value"]
+    if isinstance(value, str):
+        return bool(value.strip())
+    if type(value) is float:
+        return isfinite(value)
+    return type(value) in (int, bool)
 
 
 def same_answer(pred, ref, field):

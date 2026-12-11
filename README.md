@@ -2,6 +2,9 @@
 
 [Open the guiding notebook](GlobalForms-metric-pilot.ipynb) to compare Track A form recovery and Track B scenario completion. Its saved outputs cover all bundled fixtures. Each track shows the figures, scores and error matrix for each fixture that supplies cases.
 
+**Build a Track A submission.** The [provider starter](examples/vercel-gateway/README.md) takes a blank PDF, returns a validated PredictFormSpec and scores it against a fixture. It uses the [shared prediction instructions](src/globalforms/predict_form_spec.pilot-2.md).
+**Complete a Track B scenario.** The [Track B starter](examples/vercel-gateway/README.md#track-b--complete-a-scenario) accepts a reference or recovered spec and includes a scored pair of reviewer omissions.
+
 | Fixture | Source page | Track A | Track B | What to look for |
 |---|---:|---:|---:|---|
 | [Incident](fixtures/incident/review.json) | 1 | 5 | 5 | Geometry, field ownership, sections, roles, rules, and when a blank earns credit |
